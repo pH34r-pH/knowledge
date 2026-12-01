@@ -1032,7 +1032,7 @@
   "input_snapshots": [
     {
       "path": "references/external/works.jsonl",
-      "sha256": "3eef4ee29fcc650779544a41c5f371091bdcb683b7d9546aa0cf9be3f2529b77",
+      "sha256": "721f660b7789b1b126315468fd3a85e2e5b44a92223eeea472e0775ef5c1339c",
       "record_count": 371
     },
     {
