@@ -2,6 +2,8 @@ Structured research corpus for experiments with graph-based lookup and retrieval
 
 ![Knowledge — Sources, evidence, and connections for research.](docs/assets/hero.png)
 
+[**Architecture and first use**](docs/architecture-guide.md) walks one nGPT citation from the article to its evidence and shows how to check a claim offline.
+
 [Repository map and validation](AGENTS.md) describes the source/evidence boundaries,
 maintained Markdown navigation and exact local checks. Search the index, backlog
 and corpus with `rg`; generated navigation graphs are no longer required.
