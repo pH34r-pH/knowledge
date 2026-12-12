@@ -158,7 +158,13 @@ class ResearchIntakeTests(unittest.TestCase):
                 self.assertEqual(old["canonical_identifiers"], current["canonical_identifiers"])
                 self.assertEqual(old["publication_date"], current["publication_date"])
                 review = reviews[current["id"]]
-                self.assertEqual(review["permitted_uses"], reviews[old["id"]]["permitted_uses"])
+                prior = reviews[old["id"]]
+                self.assertEqual((prior["status"], prior["permitted_uses"]), ("revised", {}))
+                self.assertEqual(review["status"], "verified")
+                self.assertEqual(review["permitted_uses"], {
+                    "index": "bibliographic-metadata", "search": "bibliographic-metadata",
+                })
+                self.assertEqual(prior["expires_on"], review["expires_on"])
                 raw = (ROOT / review["local_path"]).read_bytes()
                 self.assertEqual(hashlib.sha256(raw).hexdigest(), review["sha256"])
                 self.assertEqual(json.loads(raw)["authors"], current["authors"])
