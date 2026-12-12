@@ -143,6 +143,31 @@ class ResearchIntakeTests(unittest.TestCase):
                 self.assertEqual(old["canonical_identifiers"]["arxiv"], current["canonical_identifiers"]["arxiv"])
         self.assertNotEqual(self.by_id["KWRK-000193"]["title"], self.by_id["KWRK-000364"]["title"])
 
+    def test_december_metadata_retains_prior_revisions_and_exact_author_order(self) -> None:
+        reviews = {row["work_id"]: row for row in read_jsonl(ROOT / "governance/source-reviews.jsonl")}
+        for before, after, base, old_version, new_version in (
+            (91, 372, "2508.12851", 4, 5),
+            (209, 373, "2607.20519", 1, 2),
+            (363, 374, "2605.18797", 3, 4),
+        ):
+            with self.subTest(paper=base):
+                old, current = self.by_id[f"KWRK-{before:06d}"], self.by_id[f"KWRK-{after:06d}"]
+                self.assertEqual(current["supersedes"], old["id"])
+                self.assertEqual(old["source_url"], f"https://arxiv.org/abs/{base}v{old_version}")
+                self.assertEqual(current["source_url"], f"https://arxiv.org/abs/{base}v{new_version}")
+                self.assertEqual(old["canonical_identifiers"], current["canonical_identifiers"])
+                self.assertEqual(old["publication_date"], current["publication_date"])
+                review = reviews[current["id"]]
+                self.assertEqual(review["permitted_uses"], reviews[old["id"]]["permitted_uses"])
+                raw = (ROOT / review["local_path"]).read_bytes()
+                self.assertEqual(hashlib.sha256(raw).hexdigest(), review["sha256"])
+                self.assertEqual(json.loads(raw)["authors"], current["authors"])
+                if before == 91:
+                    self.assertNotEqual(old["title"], current["title"])
+                    self.assertEqual(current["authors"][1:4], ["Jianqiang Zhong", "Liming Wang", "Liangkun Chen"])
+                else:
+                    self.assertEqual((old["title"], old["authors"]), (current["title"], current["authors"]))
+
     def test_activation_transfer_v2_preserves_v1_author_history(self) -> None:
         old, current = self.by_id["KWRK-000235"], self.by_id["KWRK-000365"]
         self.assertEqual(current["supersedes"], old["id"])
