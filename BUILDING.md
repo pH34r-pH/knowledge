@@ -50,6 +50,8 @@ The corpus is only as trustworthy as its citations; a fabricated or misgrounded 
 
 ## Public research identity maintenance
 
+[Follow a worked example](docs/architecture-guide.md) from an article citation to a dated claim review.
+
 Before reusing an accepted claim, inspect its scope, evidence and source
 review at the exact Knowledge commit pinned by the consumer.
 
