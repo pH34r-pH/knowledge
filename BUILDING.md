@@ -50,6 +50,24 @@ The corpus is only as trustworthy as its citations; a fabricated or misgrounded 
 
 ## Public research identity maintenance
 
+Before reusing an accepted claim, inspect its scope, evidence and source
+review at the exact Knowledge commit pinned by the consumer.
+
+```sh
+python tools/claim_review_report.py --root "$KNOWLEDGE_CHECKOUT" \
+  --commit "$PINNED_SHA" --as-of 2026-12-11 --claim KCLM-000001 \
+  --expected-content-sha256 "$CLAIM_SHA256" --require-current
+```
+
+Supply the intended review date and the consumer's expected claim digest.
+To inspect all accepted claims including older attributions, omit
+`--claim`, `--expected-content-sha256` and `--require-current`.
+The command reads committed registries locally and verifies retained
+source files in the selected checkout. A review gap leaves historical
+evidence intact. Even a current source review only grants the listed
+bibliographic uses. Assess the proposed use and empirical relevance
+separately. See the [offline review contract](spec/features/claim-review/index.md).
+
 [`references/external/works.jsonl`](references/external/works.jsonl) remains the canonical Work registry. The dated literature audit keeps its historical rows and statuses; the generated [public bibliography identity crosswalk](reports/public-bibliography-identity-crosswalk-2026-10-07.json) maps public identities to those records without becoming another registry. Its companion [reviewed input](reports/research-identity-reconciliation-input-2026-10-07.json) retains unresolved identity leads, manuscript-bibliography-only sources, provisional candidates, nonpaper pointers, and names-only leads.
 
 The bounded reconciliation contains 186 unique identities: 153 in the baseline union of 80 prior Works and 75 audit rows (two matches), plus 31 identity leads and two manuscript-bibliography sources. Three Work rows were added only for identities marked verified. A Work identity does not assert a finding, article adoption, or accepted claim. The 12 provisional candidates remain influence-unverified. This is not complete world-literature coverage; PR review threads and inaccessible Notion material remain gaps.

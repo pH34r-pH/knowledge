@@ -8,6 +8,10 @@
     {
       "label": "External claim adapter",
       "document": "knowledge/external-claim-adapter"
+    },
+    {
+      "label": "Offline claim review",
+      "document": "knowledge/claim-review"
     }
   ]
 }

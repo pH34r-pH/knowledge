@@ -8,6 +8,13 @@
       "assets": [],
       "visibility": "public"
     },
+    "knowledge/claim-review": {
+      "path": "features/claim-review/index.md",
+      "role": "feature",
+      "normative_dependencies": ["knowledge/external-claim-adapter"],
+      "assets": [],
+      "visibility": "public"
+    },
     "knowledge/external-claim-adapter": {
       "path": "features/external-claim-adapter/index.md",
       "role": "feature",
@@ -17,6 +24,9 @@
     }
   },
   "features": {
+    "claim-review": {
+      "root": "knowledge/claim-review"
+    },
     "external-claim-adapter": {
       "root": "knowledge/external-claim-adapter"
     }

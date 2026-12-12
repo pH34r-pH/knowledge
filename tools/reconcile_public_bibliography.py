@@ -787,7 +787,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"FAILED: {len(errors)} crosswalk error(s)", file=sys.stderr)
             return 1
         if args.write:
-            OUTPUT_PATH.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            OUTPUT_PATH.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n",
+                                   encoding="utf-8", newline="\n")
         print(f"OK: {len(document['sources'])} public source identities; {len(document['provisional_candidate_register'])} provisional candidates; {len(document['nonpaper_source_pointers'])} nonpaper pointers")
         return 0
     except (OSError, ValueError, KeyError, json.JSONDecodeError) as exc:

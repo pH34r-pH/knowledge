@@ -4,7 +4,13 @@ from __future__ import annotations
 
 import copy
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
+import reconcile_public_bibliography as bibliography
 from reconcile_public_bibliography import WORKS_PATH, build_crosswalk, canonical_key, read_jsonl, validate_crosswalk
 
 
@@ -12,6 +18,14 @@ class CrosswalkTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.document = build_crosswalk()
+
+    def test_generated_report_uses_the_same_lf_bytes_on_all_hosts(self) -> None:
+        with TemporaryDirectory() as directory:
+            target = Path(directory) / "report.json"
+            with patch.object(bibliography, "OUTPUT_PATH", target), redirect_stdout(StringIO()):
+                self.assertEqual(bibliography.main(["--write"]), 0)
+                self.assertEqual(bibliography.main(["--check"]), 0)
+            self.assertNotIn(b"\r", target.read_bytes())
 
     def test_reconciled_counts_match_the_reviewed_payload(self) -> None:
         coverage = self.document["coverage"]

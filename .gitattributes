@@ -1,2 +1,4 @@
 arxiv/*.pdf binary
 governance/source-evidence/*.json text eol=lf
+governance/source-reviews.jsonl text eol=lf
+references/external/*.jsonl text eol=lf

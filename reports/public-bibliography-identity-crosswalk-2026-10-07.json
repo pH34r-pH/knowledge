@@ -15,8 +15,8 @@
   },
   "coverage": {
     "KWRK_records_before_reconciliation": 80,
-    "KWRK_records_current": 371,
-    "KWRK_records_added_after_identity_checks": 291,
+    "KWRK_records_current": 374,
+    "KWRK_records_added_after_identity_checks": 294,
     "DLS_audit_records": 75,
     "matched_identity_count": 2,
     "baseline_union_rows": 153,
@@ -1032,8 +1032,8 @@
   "input_snapshots": [
     {
       "path": "references/external/works.jsonl",
-      "sha256": "721f660b7789b1b126315468fd3a85e2e5b44a92223eeea472e0775ef5c1339c",
-      "record_count": 371
+      "sha256": "7e17894770ab3ffa5bac8af16c540e13f1df252830eccdf141d8e59034efd197",
+      "record_count": 374
     },
     {
       "path": "reports/domain-scaling-lab-literature-audit-2026-09-01.json",

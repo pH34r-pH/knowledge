@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "kind": "brownfield-onboarding-record",
+  "repository": "pH34r-pH/knowledge",
+  "baseline_revision": "73420b6a08800c542570a5c983fa5c355057e816",
+  "areas": [
+    {
+      "feature_id": "claim-review",
+      "paths": [
+        "tools/claim_review_report.py"
+      ]
+    }
+  ],
+  "requirements": {
+    "claim-review#CR-FR-001": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_001_commit_is_authoritative"
+        }
+      ]
+    },
+    "claim-review#CR-FR-002": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_002_exact_consumer_hash"
+        }
+      ]
+    },
+    "claim-review#CR-FR-003": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_003_replacement_preserves_the_old_attribution"
+        }
+      ]
+    },
+    "claim-review#CR-FR-004": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_004_metadata_scope_never_approves_empirical_use"
+        }
+      ]
+    },
+    "claim-review#CR-SC-001": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "build/claim-review/tests.md"
+        }
+      ]
+    }
+  },
+  "known_defects": [],
+  "oracle": [
+    {
+      "case": "CR-001",
+      "requirements": [
+        "claim-review#CR-FR-001",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CR-002",
+      "requirements": [
+        "claim-review#CR-FR-002",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CR-003",
+      "requirements": [
+        "claim-review#CR-FR-003",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CR-004",
+      "requirements": [
+        "claim-review#CR-FR-004",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    }
+  ],
+  "acceptance": {
+    "state": "candidate"
+  },
+  "initial_gaps": [
+    "claim-review#CR-FR-001",
+    "claim-review#CR-FR-002",
+    "claim-review#CR-FR-003",
+    "claim-review#CR-FR-004",
+    "claim-review#CR-SC-001"
+  ],
+  "spec_kit_layout": null
+}

@@ -28,6 +28,7 @@ jobs:
         run: |
           specified-check-layout --root .
           specified-onboarding onboarding.json --root .
+          specified-onboarding onboarding-claim-review.json --root .
 
   documentation:
     name: Changed documentation
