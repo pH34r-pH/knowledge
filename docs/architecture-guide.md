@@ -56,6 +56,32 @@ For the example revision, change the date to `2026-12-27` and add `--require-cur
 
 Exit 2 indicates an input or validation error. For `expected the full Knowledge commit`, supply the 40-character output of `git rev-parse HEAD`. For a digest mismatch, compare the pinned revision and the independently recorded digest before proceeding.
 
+## When the version matches but the file changes
+
+On December 12, 2026, the [source check](https://github.com/pH34r-pH/knowledge/actions/runs/48937445429)
+observed two different PDFs for [Hyper-SET, revision 3](https://arxiv.org/abs/2502.11646v3).
+The [article citation](../corpus/ml-techniques/complex-phase-aware-hyperspherical-transformers.md)
+and `KWRK-000310` both specify that revision. The version string alone
+cannot establish byte identity.
+
+| PDF | SHA-256 |
+| --- | --- |
+| [Retained copy](../arxiv/2502.11646.pdf) | `eec03a89a07a1586cb050c84ad0edf78c244d25b87e69c2183c6199a6a98975f` |
+| [Publisher copy](https://arxiv.org/pdf/2502.11646v3) observed that day | `7d628cf2300590b591247684eaa9a7ece7ec6b56b2afd4e4386cbb95b5a92d54` |
+
+Both copies have 31 pages. Layout-preserving text extraction differed on
+pages 5, 21 and 29. Keep the [original review](https://github.com/pH34r-pH/knowledge/blob/780390d7d9a5296b742ed55edba7d855a5348820/governance/source-reviews.jsonl#L22)
+with the retained copy. Treat equivalence of the two files as unverified.
+
+For **bibliographic indexing and search only**, a separate check of the
+[publisher's Atom record](https://export.arxiv.org/api/query?id_list=2502.11646&max_results=1)
+matched the title, ordered authors, original publication date, venue and
+exact revision against the registered Work. The
+[metadata snapshot](../governance/source-evidence/KWRK-000310.json)
+is the input to the [schema v2 review](../governance/source-reviews.jsonl).
+The use limits and expiry are unchanged. Any full-text use or claim
+attribution requires its own evidence.
+
 ## Where to go next
 
 - [BUILDING.md](../BUILDING.md#public-research-identity-maintenance) describes the review procedure. [The reference guide](../references/AGENTS.md#reviewed-source-metadata) covers live checks and revision coverage.
