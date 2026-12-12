@@ -259,10 +259,13 @@ def _assert_rejections(repo: Path, first: str) -> None:
 
 
 def _assert_control_path(repo: Path, first: str) -> None:
-    (repo / TEST_LIVING_DIRECTORY / "control\n.md").write_text("# Control\n", encoding="utf-8")
-    commit(repo, "control character")
+    # Windows cannot create this name. Put it in a Git tree and exercise the
+    # same NUL-delimited diff as the checker without a filesystem checkout.
+    blob = git(repo, "rev-parse", f"{first}:README.md").strip()
+    entries = git(repo, "ls-tree", "-z", first) + b"100644 blob " + blob + b"\tcontrol\n.md\0"
+    tree = subprocess.check_output(["git", "-C", str(repo), "mktree", "-z"], input=entries).decode().strip()
     try:
-        diff_entries(repo, first, "HEAD")
+        diff_entries(repo, first, tree)
     except RuntimeError as error:
         if "control character" not in str(error):
             raise AssertionError(f"unexpected control-character error: {error}")
