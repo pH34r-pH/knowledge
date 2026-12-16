@@ -7,8 +7,6 @@ sources: 1
 confidence: medium
 ---
 
-# Randomness in dynamic dictionaries
-
 ## What it is
 
 A dynamic membership dictionary answers whether a key is present while the key set changes. Yingchareonthawornchai and Žužić show that deterministic dictionaries cannot promise constant amortized probes for both insertion and lookup over all operation sequences in the linear-space regime of their model. At capacity $N$, with word and key width $w=2\lceil\log_2 N\rceil$, a deterministic structure using $O(N)$ cells encounters a sequence of at most $2N$ operations from empty that costs $\Omega(N\log\log\log N)$ probes. The theorem only needs insertions and membership queries, not deletion [1, Theorem 1.1].
