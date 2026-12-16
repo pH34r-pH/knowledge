@@ -65,6 +65,8 @@ General-knowledge articles on software engineering design patterns, ML technique
 - [Logarithmic and closed numerical representations for neural arithmetic](corpus/ml-techniques/logarithmic-closed-numerical-representations.md) — logarithmic grids simplify product formation, but accumulation phases, finite-width closure, conversion, and system integration remain on the bill.
 
 **Adjacent knowledge**
+
+- [Randomness in dynamic dictionaries](corpus/adjacent-knowledge/dynamic-dictionary-randomness.md) — when deterministic exact membership cannot have both constant amortized operations and linear space.
 - [Graceful degradation: ranked fallback chains](corpus/adjacent-knowledge/graceful-degradation.md) — order methods best-to-worst, return on first success, own the last rung locally, never hard-fail.
 - [Model Context Protocol (MCP): the agent–tool integration standard](corpus/adjacent-knowledge/model-context-protocol.md) — tool schema and execution move behind a runtime-discoverable wire protocol; N×M collapses to M+N, and every strength is the flip side of a documented attack.
 - [Prompt injection and the lethal trifecta](corpus/adjacent-knowledge/prompt-injection-lethal-trifecta.md) — private data + untrusted content + an egress channel is exploitable in plain English; the only sound fix is deterministic enforcement in the runtime.

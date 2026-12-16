@@ -12,6 +12,14 @@ All 119 citations across the 10 articles below were audited on 2026-07-01 agains
 
 ## Entries
 
+### 2026-12-15 — Dynamic dictionary randomness
+
+- **Status:** current scoped preprint intake, pending local proof replay
+- **Method:** deep-research, pinned primary text and independent statement scope review
+- **Sources:** 1 · **Confidence:** medium for an attributed preprint, not an independent proof certification
+- **File:** [Randomness in dynamic dictionaries](adjacent-knowledge/dynamic-dictionary-randomness.md)
+- **Citation audit:** v1 HTML resolved; a separate reader checked Theorems 1.1–1.3 and Appendix B. The authors' Lean report is distinct from a local replay.
+
 ### 2026-11-27 — Reconcile three pinned arXiv revisions
 
 - **Status** Current citation revisions for four articles.
