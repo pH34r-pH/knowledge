@@ -23,6 +23,8 @@ Rank by **marginal value to an LLM with a training cutoff**, not importance in t
 - [x] Software supply-chain security: SBOM, SLSA, sigstore/provenance — post-xz-attack best practice (harness: deep-research)
 - [x] OpenTelemetry as the observability standard: unified traces/metrics/logs, semantic conventions (harness: deep-research)
 
+- [x] Dynamic dictionary randomness: distinguish the online lower bound from static and dense-key alternatives (harness: deep-research)
+
 ## Software Engineering Design Patterns
 
 - [x] Saga pattern for distributed transactions — replaces two-phase commit across service boundaries; foundational to any service-decomposition project (harness: deep-research)
