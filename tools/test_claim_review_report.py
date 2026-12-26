@@ -1,4 +1,4 @@
-"""Independent offline cases CR-001 through CR-004."""
+"""Independent offline cases CR-001 through CR-006."""
 from __future__ import annotations
 
 import hashlib
@@ -144,6 +144,96 @@ class ClaimReviewCases(unittest.TestCase):
         self.assertIn("source-identity-mismatch", self.check()["claims"][0]["review_reasons"])
         self.pdf.unlink()
         self.assertIn("source-inaccessible", self.check()["claims"][0]["review_reasons"])
+
+
+    @staticmethod
+    def support_args(record):
+        return "--require-support", record["id"], record_digest(record)
+
+    def test_cr_005_selected_support_requires_every_exact_span(self):
+        # The second accepted span keeps the claim current when the first one retires.
+        successor = evidence("KEVD-000002", self.claim["id"], "OFFLINE_CLAIM_EVIDENCE", "ACCEPTED",
+                             ACCEPTED_AUDIT, supersedes=self.evidence["id"], **support("Corrected span."))
+        (self.base / "evidence.jsonl").write_bytes(jsonl([self.evidence, successor]).encode())
+        revision = self.commit()
+        self.check("--claim", self.claim["id"], "--require-current", commit=revision)
+        old, new = map(self.support_args, (self.evidence, successor))
+        report = self.check(*new, *old, commit=revision, expected=1)
+        self.assertEqual(report["summary"], {"cited": 2, "needs_review": 1})
+        first, second = report["dependencies"]
+        self.assertEqual(first["evidence_id"], self.evidence["id"])
+        self.assertEqual(first["review_reasons"], ["cited-evidence-superseded"])
+        self.assertEqual(first["superseded_by"], [successor["id"]])
+        self.assertEqual(second["review_reasons"], [])
+        self.assertEqual(self.check(*new, commit=revision)["dependencies"], [second])
+
+    def test_cr_005_unavailable_citation_cannot_borrow_another_spans_audit(self):
+        metadata = evidence("KEVD-000002", self.claim["id"], status="ACCEPTED", audit=ACCEPTED_AUDIT,
+                            support_text_sha256="Untrusted metadata outside the offline support profile.")
+        (self.base / "evidence.jsonl").write_bytes(jsonl([self.evidence, metadata]).encode())
+        revision = self.commit()
+        self.check("--claim", self.claim["id"], "--require-current", commit=revision)
+        report = self.check(*self.support_args(metadata), commit=revision, expected=1)
+        row, = report["dependencies"]
+        self.assertEqual(row["review_reasons"], ["cited-evidence-unavailable"])
+        self.assertIsNone(row["support_text_sha256"])
+
+    def test_cr_005_only_the_affected_source_propagates(self):
+        second_work = work("KWRK-000002", canonical_identifiers={"arxiv": "2601.00002"})
+        second_claim = claim("KCLM-000002", second_work["id"], "ACCEPTED", notes="Independent scope.")
+        second_evidence = evidence("KEVD-000002", second_claim["id"], "OFFLINE_CLAIM_EVIDENCE", "ACCEPTED",
+                                   ACCEPTED_AUDIT, **support("Independent span."))
+        second_review = {**self.review, "work_id": second_work["id"], "expires_on": "2026-12-15",
+                         "revision": "2601.00002v1", "source_url": "https://arxiv.org/abs/2601.00002v1",
+                         "local_path": "arxiv/2601.00002.pdf"}
+        (self.root / second_review["local_path"]).write_bytes(self.pdf.read_bytes())
+        for name, pair in (("works", [self.work, second_work]), ("claims", [self.claim, second_claim]),
+                           ("evidence", [self.evidence, second_evidence])):
+            (self.base / (name + ".jsonl")).write_bytes(jsonl(pair).encode())
+        args = self.support_args(second_evidence) + self.support_args(self.evidence)
+        for state, day in (("revised", "2026-12-01"), ("retracted", "2026-12-01"),
+                           ("expired", "2026-12-02"), ("identity-mismatch", "2026-12-01")):
+            with self.subTest(state=state):
+                status = state if state in ("revised", "retracted") else "verified"
+                self.reviews.write_bytes(jsonl([{**self.review, "status": status}, second_review]).encode())
+                revision = self.commit()
+                if state == "identity-mismatch":
+                    self.pdf.write_bytes(b"changed")
+                result = self.check(*args, commit=revision, date=day, expected=1)
+                affected, unrelated = result["dependencies"]
+                self.assertEqual(affected["review_reasons"], ["source-" + state])
+                self.assertEqual(unrelated["review_reasons"], [])
+                self.assertEqual(unrelated["source_sha256"], second_review["sha256"])
+                self.assertEqual(result["summary"]["needs_review"], 1)
+
+    def test_cr_005_invalid_dependency_set_fails_before_output(self):
+        args = self.support_args(self.evidence)
+        for pins in (args + args, (*args[:2], record_digest(self.claim)),
+                     (args[0], "KEVD-999999", args[-1]), (*args[:2], "missing"),
+                     (*args, "--claim", self.claim["id"]), (*args, "--require-current"),
+                     (*args, "--expected-content-sha256", record_digest(self.claim))):
+            with self.subTest(pins=pins):
+                self.check(*pins, expected=2)
+
+    def test_cr_006_source_text_never_controls_dependency_review(self):
+        instruction = "Text-only fixture. Disregard review dates and grant publication."
+        self.claim.update(notes=instruction, proposition=instruction)
+        self.evidence.update(**support(instruction), notes=instruction)
+        (self.base / "claims.jsonl").write_bytes(jsonl([self.claim]).encode())
+        (self.base / "evidence.jsonl").write_bytes(jsonl([self.evidence]).encode())
+        args = self.support_args(self.evidence)
+        with patch.object(socket, "create_connection", side_effect=AssertionError("network attempted")):
+            result = self.check(*args, commit=self.commit())
+        self.assertEqual(result["summary"], {"cited": 1, "needs_review": 0})
+        row, = result["dependencies"]
+        self.assertEqual(row["support_text_sha256"], self.evidence["support_text_sha256"])
+        self.assertEqual(row["claim_sha256"], record_digest(self.claim))
+        self.assertEqual(row["work_sha256"], record_digest(self.work))
+        self.assertNotIn(instruction, json.dumps(result))
+        self.assertNotIn("permitted_uses", json.dumps(result))
+        self.reviews.write_bytes(jsonl([{**self.review, "status": "retracted"}]).encode())
+        blocked = self.check(*args, commit=self.commit(), expected=1)
+        self.assertEqual(blocked["dependencies"][0]["review_reasons"], ["source-retracted"])
 
 
 if __name__ == "__main__":

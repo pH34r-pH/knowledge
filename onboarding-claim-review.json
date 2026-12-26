@@ -60,6 +60,30 @@
         }
       ]
     },
+    "claim-review#CR-FR-005": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_005_selected_support_requires_every_exact_span"
+        }
+      ]
+    },
+    "claim-review#CR-FR-006": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "spec/features/claim-review/index.md"
+        },
+        {
+          "kind": "test",
+          "reference": "tools/test_claim_review_report.py::test_cr_006_source_text_never_controls_dependency_review"
+        }
+      ]
+    },
     "claim-review#CR-SC-001": {
       "sources": [
         {
@@ -102,6 +126,22 @@
         "claim-review#CR-SC-001"
       ],
       "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CR-005",
+      "requirements": [
+        "claim-review#CR-FR-005",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CR-006",
+      "requirements": [
+        "claim-review#CR-FR-006",
+        "claim-review#CR-SC-001"
+      ],
+      "expected_source": "accepted-spec"
     }
   ],
   "acceptance": {
@@ -112,6 +152,8 @@
     "claim-review#CR-FR-002",
     "claim-review#CR-FR-003",
     "claim-review#CR-FR-004",
+    "claim-review#CR-FR-005",
+    "claim-review#CR-FR-006",
     "claim-review#CR-SC-001"
   ],
   "spec_kit_layout": null

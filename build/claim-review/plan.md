@@ -30,6 +30,14 @@ CR-FR-004 uses the existing offline source policy and copies only metadata
 uses from a verified review. No live source checker runs. The report has
 no persistent state.
 
+CR-FR-005 and CR-FR-006 reuse this review in memory. The writer supplies
+one pair per cited span, using the evidence ID and canonical record digest
+from the synthesis's pinned inputs. That record binds the claim, locator
+when present, and support text digest. Resolve the exact evidence for
+each accepted claim at the same commit. A different valid span for the
+same claim cannot satisfy this dependency. Retain the individual reasons
+and count each cited record requiring review once.
+
 ## Public interface
 
 ```sh
@@ -46,3 +54,11 @@ zero unless `--require-current` selects one exact claim that needs review,
 in which case it exits one and still emits the report. An input or integrity
 error exits two with no report. No switches, signatures or outputs of the
 existing external claim adapter change.
+
+For a synthesis, repeat `--require-support KEVD-ID SHA256` on one command
+with the same root, commit and date. Use this mode separately from the
+single-claim flags. It emits a compact support review with no free text
+from the registry. It returns zero for a current set, one with a report
+for review gaps and two without a report for unresolved references or
+integrity errors. A current set is an offline review outcome. Permission
+for a proposed use still requires its own decision.
