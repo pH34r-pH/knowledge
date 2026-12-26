@@ -160,11 +160,14 @@ class ResearchIntakeTests(unittest.TestCase):
                 review = reviews[current["id"]]
                 prior = reviews[old["id"]]
                 self.assertEqual((prior["status"], prior["permitted_uses"]), ("revised", {}))
-                self.assertEqual(review["status"], "verified")
-                self.assertEqual(review["permitted_uses"], {
-                    "index": "bibliographic-metadata", "search": "bibliographic-metadata",
-                })
-                self.assertEqual(prior["expires_on"], review["expires_on"])
+                if after == 374:
+                    self.assertEqual((review["status"], review["permitted_uses"]), ("revised", {}))
+                else:
+                    self.assertEqual(review["status"], "verified")
+                    self.assertEqual(review["permitted_uses"], {
+                        "index": "bibliographic-metadata", "search": "bibliographic-metadata",
+                    })
+                self.assertEqual(prior["expires_on"], "2026-12-27")
                 raw = (ROOT / review["local_path"]).read_bytes()
                 self.assertEqual(hashlib.sha256(raw).hexdigest(), review["sha256"])
                 self.assertEqual(json.loads(raw)["authors"], current["authors"])
@@ -173,6 +176,30 @@ class ResearchIntakeTests(unittest.TestCase):
                     self.assertEqual(current["authors"][1:4], ["Jianqiang Zhong", "Liming Wang", "Liangkun Chen"])
                 else:
                     self.assertEqual((old["title"], old["authors"]), (current["title"], current["authors"]))
+
+    def test_revised_arxiv_reviews_retain_original_metadata_without_uses(self) -> None:
+        reviews = {r["work_id"]: r for r in read_jsonl(ROOT / "governance/source-reviews.jsonl")}
+        for identifier, revision, reviewed, digest in (
+            ("KWRK-000059", "2610.02568v2", "2026-11-27",
+             "ed3fc648e55af02eb904a2d8104920cf434f801ea638651dbc0c1d208e1afbf0"),
+            ("KWRK-000103", "2608.04893v2", "2026-11-27",
+             "38c867c12098902311050074b473068fe2e33ca9987c9d171eefdd84e4a0d3b1"),
+            ("KWRK-000117", "2511.09149v5", "2026-11-27",
+             "55df34f46bfac31619845ee9e52a46d57b93f858c68e92b63477714354526639"),
+            ("KWRK-000365", "2606.03280v2", "2026-11-27",
+             "bdeab71c31a5700fd066f93c74758557fbeab97fa2ac5b4c874efb945fda2598"),
+            ("KWRK-000374", "2605.18797v4", "2026-12-12",
+             "864b0d8c8e18690eb739fe7e2656672e2316bbf9f71275c65c839343418cb2dd"),
+        ):
+            with self.subTest(work=identifier):
+                row = reviews[identifier]
+                self.assertEqual((row["status"], row["permitted_uses"]), ("revised", {}))
+                self.assertEqual((row["revision"], row["reviewed_on"], row["expires_on"]),
+                                 (revision, reviewed, "2026-12-27"))
+                self.assertEqual(row["source_url"], f"https://arxiv.org/abs/{revision}")
+                self.assertEqual(row["local_path"], f"governance/source-evidence/{identifier}.json")
+                self.assertEqual(row["sha256"], digest)
+                self.assertEqual(hashlib.sha256((ROOT / row["local_path"]).read_bytes()).hexdigest(), digest)
 
     def test_activation_transfer_v2_preserves_v1_author_history(self) -> None:
         old, current = self.by_id["KWRK-000235"], self.by_id["KWRK-000365"]
