@@ -2,3 +2,5 @@ arxiv/*.pdf binary
 governance/source-evidence/*.json text eol=lf
 governance/source-reviews.jsonl text eol=lf
 references/external/*.jsonl text eol=lf
+reports/domain-scaling-lab-literature-audit-2026-09-01.json text eol=lf
+reports/research-identity-reconciliation-input-2026-10-07.json text eol=lf

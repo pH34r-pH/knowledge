@@ -171,6 +171,51 @@ def claim_review(root: Path, commit: str, as_of: date, *, claim=None, expected_d
     }
 
 
+def _support_row(claim, item):
+    work = claim["work"]
+    source = work["source_review"]
+    reasons = list(claim["review_reasons"])
+    if item["superseded_by"]:
+        reasons.append("cited-evidence-superseded")
+    elif not item["current_offline_support"]:
+        reasons.append("cited-evidence-unavailable")
+    # The adapter verifies the support digest for retained offline spans only.
+    support_digest = item["support_text_sha256"] if item["offline_validation"] in (
+        "OFFLINE_FULL", "OFFLINE_CLAIM_EVIDENCE",
+    ) else None
+    return {
+        "evidence_id": item["object_id"], "evidence_sha256": item["content_sha256"],
+        "support_text_sha256": support_digest, "superseded_by": item["superseded_by"],
+        "claim_id": claim["object_id"], "claim_sha256": claim["content_sha256"],
+        "work_id": work["object_id"], "work_sha256": work["content_sha256"],
+        "source_sha256": source["sha256"], "source_state": source["state"],
+        "review_reasons": sorted(reasons),
+    }
+
+
+def support_review(report, pins):
+    """Check only the declared evidence dependencies of one quotation or synthesis."""
+    if not pins:
+        raise ValueError("at least one evidence reference is required")
+    available = {item["object_id"]: (claim, item)
+                 for claim in report["claims"] for item in claim["evidence"]}
+    selected = {}
+    for identifier, expected in pins:
+        if identifier not in available or identifier in selected:
+            raise ValueError("unknown or repeated evidence reference for accepted claims")
+        claim, item = available[identifier]
+        if not SHA256_RE.fullmatch(expected) or not hmac.compare_digest(item["content_sha256"], expected):
+            raise ValueError("expected the exact evidence record SHA-256")
+        selected[identifier] = _support_row(claim, item)
+    rows = [selected[key] for key in sorted(selected)]
+    return {
+        "schema": "knowledge-support-review/v1",
+        **{k: report[k] for k in ("repository", "commit", "registry_sha256", "as_of", "live_readback")},
+        "dependencies": rows,
+        "summary": {"cited": len(rows), "needs_review": sum(bool(row["review_reasons"]) for row in rows)},
+    }
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."))
@@ -179,17 +224,24 @@ def main(argv=None):
     parser.add_argument("--claim", help="accepted KCLM identifier")
     parser.add_argument("--expected-content-sha256", help="independent Lab digest of the requested claim")
     parser.add_argument("--require-current", action="store_true", help="exit one on gaps for one named claim")
+    parser.add_argument("--require-support", action="append", nargs=2, metavar=("EVIDENCE_ID", "SHA256"),
+                        help="check one exact evidence record per citation, repeat for a synthesis")
     args = parser.parse_args(argv)
     try:
+        if args.require_support and (args.claim is not None or args.expected_content_sha256 is not None
+                                     or args.require_current):
+            raise ValueError("--require-support cannot be combined with single-claim options")
         if args.require_current and args.claim is None:
             raise ValueError("--require-current requires --claim")
         report = claim_review(args.root.resolve(), args.commit, review_date(args.as_of),
                               claim=args.claim, expected_digest=args.expected_content_sha256)
+        if args.require_support:
+            report = support_review(report, args.require_support)
         print(json.dumps(report, sort_keys=True, allow_nan=False))
     except (ValueError, OSError, subprocess.SubprocessError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 2
-    return int(args.require_current and report["summary"]["needs_review"] > 0)
+    return int((args.require_current or args.require_support is not None) and report["summary"]["needs_review"] > 0)
 
 
 if __name__ == "__main__":
