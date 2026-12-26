@@ -27,7 +27,7 @@ training or empirical authority.
 | --- | --- | --- |
 | CR-US1 | The Lab checks a pinned external claim. | AS1: The exact claim and its hash resolve without network access. AS2: A different claim hash fails even when the work is real. |
 | CR-US2 | A maintainer inspects a proposed attribution. | AS1: Missing scope, stale sources and superseded evidence are visible. AS2: Metadata permissions cannot establish a mechanism or empirical applicability. |
-| CR-US3 | A writer checks the exact support spans used in a synthesis. | AS1: A different current span cannot rescue a superseded citation. AS2: One expired source flags the synthesis and leaves unrelated support unchanged. |
+| CR-US3 | A writer checks the exact support spans used in a synthesis. | AS1: A different current span cannot rescue a superseded citation. AS2: One missing, unconfirmed, changed, expired or retracted source flags the synthesis and leaves unrelated support unchanged. |
 
 ## Functional requirements
 
