@@ -146,6 +146,22 @@ class ClaimReviewCases(unittest.TestCase):
         self.assertIn("source-inaccessible", self.check()["claims"][0]["review_reasons"])
 
 
+    def test_cr_004_matching_bytes_do_not_add_uses(self):
+        scope = "bibliographic-metadata"
+        for uses in ({}, {"index": scope}, {"search": scope}, {"index": scope, "search": scope}):
+            with self.subTest(uses=uses):
+                self.reviews.write_bytes(jsonl([{**self.review, "permitted_uses": uses}]).encode())
+                result = self.check(commit=self.commit())["claims"][0]
+                source = result["work"]["source_review"]
+                self.assertEqual(source["state"], "verified")
+                self.assertEqual(source["permitted_uses"], uses)
+                self.assertEqual(result["empirical_applicability"], "not-assessed")
+        for extra in ({"augment": scope}, {"train": scope}, {"publish": scope}, {"search": "full-text"}):
+            with self.subTest(extra=extra):
+                row = {**self.review, "permitted_uses": {"index": scope, **extra}}
+                self.reviews.write_bytes(jsonl([row]).encode())
+                self.check(commit=self.commit(), expected=2)
+
     @staticmethod
     def support_args(record):
         return "--require-support", record["id"], record_digest(record)
@@ -191,20 +207,29 @@ class ClaimReviewCases(unittest.TestCase):
                            ("evidence", [self.evidence, second_evidence])):
             (self.base / (name + ".jsonl")).write_bytes(jsonl(pair).encode())
         args = self.support_args(second_evidence) + self.support_args(self.evidence)
-        for state, day in (("revised", "2026-12-01"), ("retracted", "2026-12-01"),
-                           ("expired", "2026-12-02"), ("identity-mismatch", "2026-12-01")):
+        self.reviews.write_bytes(jsonl([self.review, second_review]).encode())
+        baseline = self.check(*args, commit=self.commit())
+        self.assertEqual(baseline["summary"], {"cited": 2, "needs_review": 0})
+        retained = self.pdf.read_bytes()
+        for state in ("revised", "retracted", "unconfirmed", "expired", "review-required",
+                      "identity-mismatch", "inaccessible"):
             with self.subTest(state=state):
-                status = state if state in ("revised", "retracted") else "verified"
-                self.reviews.write_bytes(jsonl([{**self.review, "status": status}, second_review]).encode())
+                self.pdf.write_bytes(retained)
+                day = "2026-12-02" if state == "expired" else "2026-12-01"
+                status = state if state in ("revised", "retracted", "unconfirmed") else "verified"
+                reviews = [] if state == "review-required" else [{**self.review, "status": status}]
+                self.reviews.write_bytes(jsonl([*reviews, second_review]).encode())
                 revision = self.commit()
                 if state == "identity-mismatch":
                     self.pdf.write_bytes(b"changed")
+                if state == "inaccessible":
+                    self.pdf.unlink()
                 result = self.check(*args, commit=revision, date=day, expected=1)
                 affected, unrelated = result["dependencies"]
+                self.assertEqual(affected["source_state"], state)
                 self.assertEqual(affected["review_reasons"], ["source-" + state])
-                self.assertEqual(unrelated["review_reasons"], [])
-                self.assertEqual(unrelated["source_sha256"], second_review["sha256"])
-                self.assertEqual(result["summary"]["needs_review"], 1)
+                self.assertEqual(unrelated, baseline["dependencies"][1])
+                self.assertEqual(result["summary"], {"cited": 2, "needs_review": 1})
 
     def test_cr_005_invalid_dependency_set_fails_before_output(self):
         args = self.support_args(self.evidence)

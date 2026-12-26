@@ -27,7 +27,8 @@ Only accepted records with a fully passed audit and a retained support span
 qualify as offline support. The historical acceptance rule is unchanged.
 
 CR-FR-004 uses the existing offline source policy and copies only metadata
-uses from a verified review. No live source checker runs. The report has
+uses from a verified review. Indexing and search are independent decisions.
+A matching digest adds no uses. No live source checker runs. The report has
 no persistent state.
 
 CR-FR-005 and CR-FR-006 reuse this review in memory. The writer supplies
@@ -36,7 +37,8 @@ from the synthesis's pinned inputs. That record binds the claim, locator
 when present, and support text digest. Resolve the exact evidence for
 each accepted claim at the same commit. A different valid span for the
 same claim cannot satisfy this dependency. Retain the individual reasons
-and count each cited record requiring review once.
+and count each cited record requiring review once. Compare all fields
+of an unaffected citation against its result before the source change.
 
 ## Public interface
 
