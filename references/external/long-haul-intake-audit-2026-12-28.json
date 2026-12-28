@@ -1,0 +1,1722 @@
+{
+  "date": "2026-12-28",
+  "scope": "Public source identity and selected method review only. No new claims, evidence, source permissions, replication or deployment decisions.",
+  "repository": "https://github.com/pH34r-pH/long-haul",
+  "commit": "0eeb9e6d1a724070aff7144ff5815a206f05e825",
+  "commits_reachable": 428,
+  "github": {
+    "through_number": 494,
+    "issues": 303,
+    "pull_requests": 191,
+    "comments": 818,
+    "inline_review_comments": 0,
+    "reviews": 0,
+    "pages": {
+      "issues_including_pulls": [
+        100,
+        100,
+        100,
+        100,
+        94
+      ],
+      "issue_comments": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        18
+      ],
+      "inline_review_comments": [
+        0
+      ]
+    },
+    "terminal": "No next page for each collection. Point-in-time scan only. No incremental checkpoint.",
+    "digest_input": "Citing entries only. UTF-8, CRLF normalized to LF. Title, LF, body for issues and pulls. LF then body for issue comments. Missing fields are empty.",
+    "citations": [
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/115",
+        "sha256": "80148a408608646ff8994221725b5892241a0ef9d98c925096ef1b85cc0a8d2a"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/122#issuecomment-5885095964",
+        "sha256": "bf66e53019ff73ffaa5e49b4cefc4f9d2c99f0e8c6fc302b51bb736e91819249"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/133",
+        "sha256": "e6c34f81fb3f55097a9b345d96f155d9df81543cf62320796ce4ce9f0ee5825f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/151",
+        "sha256": "34b4bd19c701206d67dba6609fe8a6eca403055d4754e8e273569b126983745f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/152",
+        "sha256": "8ebac9cc1313d3089c5e4fa07f3982299ce6ba0dcc6b8503de15d0e64f506d4c"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/153",
+        "sha256": "c6b05889d7a6826737ff693b1e1376b2591e0fcfa896ddc1d078da6317f86754"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/154",
+        "sha256": "d822b94108d4c0c6cc2beaad09e388dfd8f12acc5ef616e38114fab0d23c459c"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/165",
+        "sha256": "57c09bcb3ec41d7d3b9ff294c3e7f018a2da4f3f051c4f5404258946bd1cbca3"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/166",
+        "sha256": "243e503332eeb11dc8012286dd2d7d42d2e13e43f64948e2f92542cfe2b0c195"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/168",
+        "sha256": "e92af1d6739a598c6a93be52411fbd0cebbe8f9c91e6b27b6b0ba2e73e091f55"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/171",
+        "sha256": "dc7028cbc620575f1b4d42a3c21edbccbf960af1235a36044375f9d5f591e02e"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/174",
+        "sha256": "0a0e7b3a1f2452be3fe9dff5a43d8edd71844649b3289f25d4b4fb75f87b9637"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/175",
+        "sha256": "3f1f532291fdaf908d829ecb1b6c46a8801c4446d9cb2f086dae8861d60a960f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/180",
+        "sha256": "f34ee2cc6598b41bd98a132ef6b94c3193a38374b21aebf027911410f16a4116"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/180#issuecomment-6090719696",
+        "sha256": "633e8f320919e66c62d436d58d112e4dd19c512b071b3b5941af1a6fb3f7d429"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/189",
+        "sha256": "41ad16a95259906acea0a83f0d665f8cb7930014083215fe6e22c7ffb2419c22"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/202",
+        "sha256": "ce1cf2d546f9108e9c231fb3c51083e40f9d74f975499e34c3d43a4ff822e9ca"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/205",
+        "sha256": "65a4f59438662d5e04d1862c591a1b01a5c8d86dc41567f4d22030a2b1f301b9"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/215",
+        "sha256": "40f76175a2a227b3b3ef54433698e27ee4368ca93a4f78beae640a6ef36e84e0"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/216",
+        "sha256": "5258dd77d2eea5e957e76ec0da489ab8b2b51fc02ea60e1d47b9b60f20766c38"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/223",
+        "sha256": "2d853b74531bfeec7e54489bc0b2b0f499959b8907f91480c137b4192b6b8684"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/225",
+        "sha256": "7c588f761143fdd968aeb446fccf9b35eff662d4eeb2912d3f3b10050f2d4d79"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/226",
+        "sha256": "ff1561ad00a04a23e68c4716a8aff9fd33afc93a61109dada8f65640a1851ab1"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/232",
+        "sha256": "ad1a72977b4c17481c1d88641d6968b2d04c66b1962413d4b3d5c33f5b1db11e"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/233",
+        "sha256": "90c5a9b66de1233d1d8187a21f38b7627fa322e1db901c6594c34378b292d369"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/241",
+        "sha256": "679a7bb45f914d79b50a6207a15874fb8a7bd27cf504fe10c44c928660f5b94d"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/277",
+        "sha256": "ed62aad3e920cfed9e7aef9513f1ae15fd696eddf23addd58f0350b721804729"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/304#issuecomment-7755925956",
+        "sha256": "d1bd071c17eb3a78f900b522df6eda852898b3e4387b7581ce4a2c2ca40e9898"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/305",
+        "sha256": "519a194b2b32a2af8441dc95261b6b0c7ac7c8636ed181aad958b6b4b9d22558"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/308",
+        "sha256": "16f414b85235a0daf1c69c03525538a658de9459602dcde450e604fcb26a7280"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/312",
+        "sha256": "8e6c55bccdc521494013ab6f61646057ed4afac337547342221d4741bc8a4e8e"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/313",
+        "sha256": "9085db4bf91177e23310d456d301c863153983c3be7336deedcca894face14a7"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/314",
+        "sha256": "25b484ed32991b01e6674a5c07f61f2f5d0e32f18769e32830ca0393df0c13d5"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/344",
+        "sha256": "2a9d4b461fb7aeb676d7082e7e1e6fe5daf4ac31c25215be6b36a58471825e18"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/347",
+        "sha256": "65b614f2eef2aa17e9e6a05706690ad42c98b0ec1f3596a17c062c8841192381"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/348",
+        "sha256": "ebbc8910c1d82aa0eaa60903429f14bddf47e3fe2e4ef2f15084efc21fce1e4c"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/367",
+        "sha256": "83e52acebd2bf68f06136faa182a5190822837c88aac8c2943e52da731b0653c"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/371",
+        "sha256": "d3db0b7e212e07d2d9b01b5727b2e32b8eb69f36ba1d4bde370bab5b1a9a5ac4"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/375",
+        "sha256": "e6878b2b4904428ba43db6cc4362a163d489f4e9cefe5c9c6817fb746dd131be"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/376",
+        "sha256": "7dee8991c04a8aa0ec6899c7f7a07b16f032d900013053da170e2c15016e92f7"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/377",
+        "sha256": "0d91f40208c6bdccf975424158f3e03cef25d13b94ccaa2e78f91a49eaf7a6c6"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/381",
+        "sha256": "0efb90062d493d971a2e1bcd50f0c985dedbaa76b357212508342490c3ad789f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/381#issuecomment-7749443740",
+        "sha256": "b9d4b662d483721dac0120e24d82c9553a835fd84ec2f39afba6878942fc2aa7"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/382",
+        "sha256": "d182eafe9742695caf091e2357b0be15c500e1065892bce41453e603410f3b1a"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/383",
+        "sha256": "a8ddd999b56eb549e5a0364a5d13ac8a8bde7dc11044be9fe90f24abb506f7f2"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/384",
+        "sha256": "463eed3dbb9821dc804415bbd37d9f79c40fd85306c2176671dd32f4205ac8db"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/385",
+        "sha256": "d74ccb5c84e56b4f9c15ebd7c0604ee502309718c66429d4c03c1c8d9f0f1ff9"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/386",
+        "sha256": "ffe6f1963196e40a161c59f7a1ca1c9b2d237d2caa067f3f34b4f8d856fe01aa"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/387",
+        "sha256": "5062ad454c47a32f0f9178f889a85fdebc068d940636c883cd69d99a3f33cd86"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/409",
+        "sha256": "ebcf4834aa8ac9e6a0c63d7a31e6b9d51a251b16eea0cc4544e0bf0c58739f49"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/41",
+        "sha256": "22769c16a058f9e33554506fc9e452984aec17b0425985cb287409efd970a870"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/437",
+        "sha256": "b19f862103f012b44f0dace0b3652edd5e82ba1138e9a7d54fa63a23962c31b5"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/438",
+        "sha256": "8308d4bb3afcaf6ffdcc81981df26ecf0e0cc5dc29b89e20ac7605c40641ef36"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/439",
+        "sha256": "71a87a9e58c62e9e09fda63b058afc94fefed35db53f1d1b9eb3b3e315c2a589"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/440",
+        "sha256": "f93242f59bdbfae4ee87533ec0b76ee198ecb2c1b7afdf44c7471c2e7447e337"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/441",
+        "sha256": "5d546b895fd418dc94d2ac465fdf117f817a345a257d4d2dd556666ccbac3c2b"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/442",
+        "sha256": "3fa582312a5ef9617c877ac16452acb6fbd2080e6700133e5b59558bda2f3420"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/443",
+        "sha256": "ebf232d4839dd7ed86f383d30a5fc8b25804fc5e5fba39af6a12811da91282d9"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/46",
+        "sha256": "91229b0c9b694ac508370893c405b5649c161f6c63a167782d4de9fcd5310adb"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/46#issuecomment-6090722958",
+        "sha256": "db734e61babc02b0f1669b86de6de34302433153dc900bfe20595c5286939a7f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/47",
+        "sha256": "3943509ec894257740ffc3a7800cdc800f318397daa60485bbda8c5f6e0f62c0"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/49",
+        "sha256": "457a1800934271baa1aede76dee037682f781942887639a9fccab91a333d6c7f"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/50",
+        "sha256": "e2b73b99d69c87a4d1072bdbe3d57608740f7e68f9781b6ea21696a64e7604dc"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/65",
+        "sha256": "c7bfda0d3c11c6d28a652ebc5773d389f99e7f7f5d70d0553d3ec804d4214613"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/77",
+        "sha256": "9ed755a1a10dd72f1e5e1712cf7fb84ffbb919c1ee0d0d5b58df820a6e61f7f4"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/81",
+        "sha256": "fdedeb66725057ecae58d863bb21bb2f8be323edf9522332df45c0da89e2528b"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/81#issuecomment-6090712644",
+        "sha256": "f8c950d6c17e4c35a0663623f66899a52a9362a22cb3d899f319f588285e5788"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/81#issuecomment-6090891067",
+        "sha256": "3b0ec0c1d854d46f4019e08484913b91306d62ddcff9e8a9d8323600dc17e4a5"
+      },
+      {
+        "url": "https://github.com/pH34r-pH/long-haul/issues/97",
+        "sha256": "8b3770a81ca2ed6dc78887c825b4e672447a71a62572b01032b76c37c25f0333"
+      }
+    ]
+  },
+  "totals": {
+    "issues_distinct_arxiv": 67,
+    "new": 62,
+    "reused": 48,
+    "retained_arxiv": 97
+  },
+  "works": [
+    {
+      "work_id": "KWRK-000375",
+      "registration": "new",
+      "title": "Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models",
+      "arxiv_revision": "2411.12580v2",
+      "source_url": "https://arxiv.org/abs/2411.12580v2",
+      "pdf_sha256": "b2dfdee58a5ca1c2b20bf0aa2393a816fe3256e0fb95571e755ff1d7e5305432",
+      "requested_reading": true
+    },
+    {
+      "work_id": "KWRK-000376",
+      "registration": "new",
+      "title": "Mixture of Parrots: Experts improve memorization more than reasoning",
+      "arxiv_revision": "2410.19034v2",
+      "source_url": "https://arxiv.org/abs/2410.19034v2",
+      "pdf_sha256": "c1821a6af5504f89ba727491bd7a5bbcfd5545cff083721bcb6f689ddf96e5c8",
+      "requested_reading": true,
+      "selected_from_bibliographies": [
+        "2510.02375"
+      ]
+    },
+    {
+      "work_id": "KWRK-000377",
+      "registration": "new",
+      "title": "From Memorization to Reasoning in the Spectrum of Loss Curvature",
+      "arxiv_revision": "2510.24256v2",
+      "source_url": "https://arxiv.org/abs/2510.24256v2",
+      "pdf_sha256": "622c1b50350fd7ea776a20a320eb74940749d6528e97d6e5ddbc952d35ffd469",
+      "requested_reading": true
+    },
+    {
+      "work_id": "KWRK-000378",
+      "registration": "new",
+      "title": "Pretraining with hierarchical memories: separating long-tail and common knowledge",
+      "arxiv_revision": "2510.02375v3",
+      "source_url": "https://arxiv.org/abs/2510.02375v3",
+      "pdf_sha256": "d9fca8d7447ee0af8c589ea9ebcd9e1982e3c9be21587409ff7072f60b21d956",
+      "requested_reading": true
+    },
+    {
+      "work_id": "KWRK-000379",
+      "registration": "new",
+      "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
+      "arxiv_revision": "2601.07372v2",
+      "source_url": "https://arxiv.org/abs/2601.07372v2",
+      "pdf_sha256": "8eab2dd35e4557d4142e5959697836f6cf926d0fbc29016257f1eea5be73df5d",
+      "requested_reading": true
+    },
+    {
+      "work_id": "KWRK-000380",
+      "registration": "new",
+      "title": "On Memorization of Large Language Models in Logical Reasoning",
+      "arxiv_revision": "2410.23123v2",
+      "source_url": "https://arxiv.org/abs/2410.23123v2",
+      "pdf_sha256": "49498119a5e61060b73510b35a894cc5e7e1b6d3a6e337ea57bbcbfd3e2f7304",
+      "requested_reading": true
+    },
+    {
+      "work_id": "KWRK-000381",
+      "registration": "new",
+      "title": "Recursive Language Models",
+      "arxiv_revision": "2512.24601v3",
+      "source_url": "https://arxiv.org/abs/2512.24601v3",
+      "pdf_sha256": "8567362c22768d9b50d4a4a8d63bb28dda2c2b2051be30d67f70f645170429ca",
+      "named_prior_art_issues": [
+        118,
+        119
+      ]
+    },
+    {
+      "work_id": "KWRK-000229",
+      "registration": "existing",
+      "title": "Confident Adaptive Language Modeling",
+      "arxiv_revision": "2207.07061v2",
+      "source_url": "https://arxiv.org/abs/2207.07061v2",
+      "pdf_sha256": "ba93507c489f44c7deed92ded872c62996b7d1b11c523f59337c6d73a75d6afa",
+      "explicit_references": {
+        "2207.07061v2": [
+          81,
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000382",
+      "registration": "new",
+      "title": "Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models",
+      "arxiv_revision": "2208.03306v1",
+      "source_url": "https://arxiv.org/abs/2208.03306v1",
+      "pdf_sha256": "2b275abe8e0fbc1d54b78bad6baea3b90592ea861902c794e2efefdac73ca9ba",
+      "explicit_references": {
+        "2208.03306": [
+          202
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000383",
+      "registration": "new",
+      "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "arxiv_revision": "2210.17323v2",
+      "source_url": "https://arxiv.org/abs/2210.17323v2",
+      "pdf_sha256": "35e339171cd48bbf8dda246bd018b11aa33a5cda0c4a1587cdae574208f56396",
+      "explicit_references": {
+        "2210.17323": [
+          226
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000282",
+      "registration": "existing",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "arxiv_revision": "2305.14314v1",
+      "source_url": "https://arxiv.org/abs/2305.14314v1",
+      "pdf_sha256": "33a4e757c19d6ea8d3cca8958fce8fe405e290272e135c99ee66065c775d5bd1",
+      "explicit_references": {
+        "2305.14314": [
+          344,
+          347
+        ]
+      },
+      "repository_path": "docs/colab-training-proposal.md"
+    },
+    {
+      "work_id": "KWRK-000035",
+      "registration": "existing",
+      "title": "Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding",
+      "arxiv_revision": "2309.08168v2",
+      "source_url": "https://arxiv.org/abs/2309.08168v2",
+      "pdf_sha256": "4136bdd1fccbc5a6e09b00548d0db2e9e83de7c6af14c8f2d5c2deb3e77219fa",
+      "explicit_references": {
+        "2309.08168": [
+          165,
+          175
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000384",
+      "registration": "new",
+      "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+      "arxiv_revision": "2312.12456v2",
+      "source_url": "https://arxiv.org/abs/2312.12456v2",
+      "pdf_sha256": "a527a2a55cf5752786a4936c20adcc06d63f0ed62c472542fb74d8e72c886e67",
+      "explicit_references": {
+        "2312.12456": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000047",
+      "registration": "existing",
+      "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+      "arxiv_revision": "2401.10774v3",
+      "source_url": "https://arxiv.org/abs/2401.10774v3",
+      "pdf_sha256": "93d98f2e858c87ee04be440ee81ab8ad93700652ed759227d25fcf75cfdd5ef0",
+      "explicit_references": {
+        "2401.10774": [
+          165
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000385",
+      "registration": "new",
+      "title": "MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache",
+      "arxiv_revision": "2401.14361v3",
+      "source_url": "https://arxiv.org/abs/2401.14361v3",
+      "pdf_sha256": "2172d3905069cafc57f370294ea4814fb23ea847018476a42181e187de82d75a",
+      "explicit_references": {
+        "2401.14361": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000040",
+      "registration": "existing",
+      "title": "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding",
+      "arxiv_revision": "2402.02057v1",
+      "source_url": "https://arxiv.org/abs/2402.02057v1",
+      "pdf_sha256": "f448d302916d213547abc262397c004b093f3d493ee0a5a365791d64b0cf8218",
+      "explicit_references": {
+        "2402.02057": [
+          165,
+          175
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000386",
+      "registration": "new",
+      "title": "Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models",
+      "arxiv_revision": "2402.07033v3",
+      "source_url": "https://arxiv.org/abs/2402.07033v3",
+      "pdf_sha256": "40c1502e197c29470a92566716fea8642b0eed38139da24e2c4ecfbdd32674c9",
+      "explicit_references": {
+        "2402.07033": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000387",
+      "registration": "new",
+      "title": "Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM",
+      "arxiv_revision": "2403.07816v1",
+      "source_url": "https://arxiv.org/abs/2403.07816v1",
+      "pdf_sha256": "d62a19a34b4c1073c61c10d708b52b08f1f47172a965e893eaee7b6581efd195",
+      "explicit_references": {
+        "2403.07816": [
+          202
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000033",
+      "registration": "existing",
+      "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
+      "arxiv_revision": "2404.16710v4",
+      "source_url": "https://arxiv.org/abs/2404.16710v4",
+      "pdf_sha256": "04359327efd434b5b06a46ce280a37f88044d45f58c42d2fc99088165b1a6ead",
+      "explicit_references": {
+        "2404.16710": [
+          165
+        ]
+      },
+      "historical_work_url": "https://aclanthology.org/2024.acl-long.681/",
+      "retained_revision_authors": [
+        "Mostafa Elhoushi",
+        "Akshat Shrivastava",
+        "Diana Liskovich",
+        "Basil Hosmer",
+        "Bram Wasti",
+        "Liangzhen Lai",
+        "Anas Mahmoud",
+        "Bilge Acun",
+        "Saurabh Agarwal",
+        "Ahmed Roman",
+        "Ahmed A Aly",
+        "Beidi Chen",
+        "Carole-Jean Wu"
+      ]
+    },
+    {
+      "work_id": "KWRK-000231",
+      "registration": "existing",
+      "title": "Fast yet Safe: Early-Exiting with Risk Control",
+      "arxiv_revision": "2405.20915v2",
+      "source_url": "https://arxiv.org/abs/2405.20915v2",
+      "pdf_sha256": "92a4c2d30edb324d90e083c76e7d231265dc0362dabff287b9dc4f3cd0a17589",
+      "explicit_references": {
+        "2405.20915v2": [
+          81,
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000388",
+      "registration": "new",
+      "title": "Low-Rank Quantization-Aware Training for LLMs",
+      "arxiv_revision": "2406.06385v3",
+      "source_url": "https://arxiv.org/abs/2406.06385v3",
+      "pdf_sha256": "9c3fdc9233f28982ed4bebad6c3ae7df68650c79500edfd53fc42207942fee28",
+      "explicit_references": {
+        "2406.06385": [
+          226
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000034",
+      "registration": "existing",
+      "title": "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees",
+      "arxiv_revision": "2406.16858v2",
+      "source_url": "https://arxiv.org/abs/2406.16858v2",
+      "pdf_sha256": "712a5af2ca1936d60eaa22cbebaaed36029777661dd61b2fab56de06eb931f6b",
+      "explicit_references": {
+        "2406.16858": [
+          165
+        ]
+      },
+      "historical_work_url": "https://aclanthology.org/2024.emnlp-main.422/"
+    },
+    {
+      "work_id": "KWRK-000389",
+      "registration": "new",
+      "title": "Etalon: Holistic Performance Evaluation Framework for LLM Inference Systems",
+      "arxiv_revision": "2407.07000v2",
+      "source_url": "https://arxiv.org/abs/2407.07000v2",
+      "pdf_sha256": "346685c81af54810b7bf98f85760e4f39c894a506a361571d153a578a92b8e07",
+      "explicit_references": {
+        "2407.07000": [
+          97
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000357",
+      "registration": "existing",
+      "title": "Turning Trash into Treasure: Accelerating Inference of Large Language Models with Token Recycling",
+      "arxiv_revision": "2408.08696v3",
+      "source_url": "https://arxiv.org/abs/2408.08696v3",
+      "pdf_sha256": "57f05b2f4794c53eaa81bcbab266267e32bff407803e2f1bf5d96e2076f98827",
+      "explicit_references": {
+        "2408.08696": [
+          165,
+          174
+        ]
+      },
+      "historical_work_url": "https://aclanthology.org/2025.acl-long.338/",
+      "retained_revision_authors": [
+        "Xianzhen Luo",
+        "Yixuan Wang",
+        "Qingfu Zhu",
+        "Zhiming Zhang",
+        "Xuanyu Zhang",
+        "Qing Yang",
+        "Dongliang Xu"
+      ]
+    },
+    {
+      "work_id": "KWRK-000096",
+      "registration": "existing",
+      "title": "No Need to Talk: Asynchronous Mixture of Language Models",
+      "arxiv_revision": "2410.03529v2",
+      "source_url": "https://arxiv.org/abs/2410.03529v2",
+      "pdf_sha256": "9eddd51c21eafcf3f9400a666b6ad5fb2d39f59ad5d3499995813cca9f9c89d2",
+      "explicit_references": {
+        "2410.03529": [
+          202
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000050",
+      "registration": "existing",
+      "title": "SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications",
+      "arxiv_revision": "2411.04975v3",
+      "source_url": "https://arxiv.org/abs/2411.04975v3",
+      "pdf_sha256": "c3cb7f16b044bbd6d2ac8849d460eba0846974b453734b2d177edae924af60f0",
+      "explicit_references": {
+        "2411.04975": [
+          165,
+          174
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000390",
+      "registration": "new",
+      "title": "Dovetail: A CPU/GPU Heterogeneous Speculative Decoding for LLM inference",
+      "arxiv_revision": "2412.18934v2",
+      "source_url": "https://arxiv.org/abs/2412.18934v2",
+      "pdf_sha256": "ff9dd371a49394799b3625b3b68acd4d46cf29605f5c1e585f7b467d242ec60b",
+      "explicit_references": {
+        "2412.18934": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000042",
+      "registration": "existing",
+      "title": "On multi-token prediction for efficient LLM inference",
+      "arxiv_revision": "2502.09419v1",
+      "source_url": "https://arxiv.org/abs/2502.09419v1",
+      "pdf_sha256": "64e5a75d813e864c2e3b83f3968a0aa8a734107e9ff42c33458aab4a2e587b37",
+      "explicit_references": {
+        "2502.09419": [
+          165
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000391",
+      "registration": "new",
+      "title": "DuoDecoding: Hardware-aware Heterogeneous Speculative Decoding with Dynamic Multi-Sequence Drafting",
+      "arxiv_revision": "2503.00784v1",
+      "source_url": "https://arxiv.org/abs/2503.00784v1",
+      "pdf_sha256": "4e4bd38acf61764faa88748b7389ac3ba465b4c5f9ca250bee7e3724ffe558c7",
+      "explicit_references": {
+        "2503.00784": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000043",
+      "registration": "existing",
+      "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
+      "arxiv_revision": "2503.01840v3",
+      "source_url": "https://arxiv.org/abs/2503.01840v3",
+      "pdf_sha256": "8a178337a1b05067907167dd81a43a7184596d71d4b795d6a0c73e6235fe1a27",
+      "explicit_references": {
+        "2503.01840": [
+          165
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000392",
+      "registration": "new",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "arxiv_revision": "2509.24372v3",
+      "source_url": "https://arxiv.org/abs/2509.24372v3",
+      "pdf_sha256": "e0e42f44e9b69d104056a7117dfe74a6ba30c707d4a0bfa54f472e951c9c9038",
+      "explicit_references": {
+        "2509.24372v3": [
+          277
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000036",
+      "registration": "existing",
+      "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models",
+      "arxiv_revision": "2510.03215v2",
+      "source_url": "https://arxiv.org/abs/2510.03215v2",
+      "pdf_sha256": "8846282656963fc48f72596f2d26c5f9f59bd6cc30c0d832b9fbe03904a34990",
+      "explicit_references": {
+        "2510.03215v2": [
+          151
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000393",
+      "registration": "new",
+      "title": "From Code Foundation Models to Agents and Applications: A Comprehensive Survey and Practical Guide to Code Intelligence",
+      "arxiv_revision": "2511.18538v5",
+      "source_url": "https://arxiv.org/abs/2511.18538v5",
+      "pdf_sha256": "246d9397c05821c7340eda4d004783d5099d5556fc99eaa161f3ba3c3a126a6b",
+      "explicit_references": {
+        "2511.18538": [
+          241
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000394",
+      "registration": "new",
+      "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+      "arxiv_revision": "2512.13607v1",
+      "source_url": "https://arxiv.org/abs/2512.13607v1",
+      "pdf_sha256": "da23d6412eb96275120469ce46037ca03a53f4875a5c8cdad1daca9d50592452",
+      "explicit_references": {
+        "2512.13607v1": [
+          371
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000395",
+      "registration": "new",
+      "title": "Quantized Evolution Strategies: High-precision Fine-tuning of Quantized LLMs at Low-precision Cost",
+      "arxiv_revision": "2602.03120v2",
+      "source_url": "https://arxiv.org/abs/2602.03120v2",
+      "pdf_sha256": "5a0dba6870433a3b51df1b79361652639fd9cd53ed8e29c52affdd301942ef60",
+      "explicit_references": {
+        "2602.03120v2": [
+          277
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000044",
+      "registration": "existing",
+      "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+      "arxiv_revision": "2602.06036v2",
+      "source_url": "https://arxiv.org/abs/2602.06036v2",
+      "pdf_sha256": "ffa514e6ce180eb1f7a39c49372f3b8170b99f8bc142d4a4daa0f087bf2ceb91",
+      "explicit_references": {
+        "2602.06036": [
+          165
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000396",
+      "registration": "new",
+      "title": "LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment",
+      "arxiv_revision": "2603.00042v2",
+      "source_url": "https://arxiv.org/abs/2603.00042v2",
+      "pdf_sha256": "73862a2bcabe11c5fbba877cddcbb92ed8d01c7d4d2b6005451c423a130aea50",
+      "explicit_references": {
+        "2603.00042v2": [
+          225,
+          226
+        ]
+      },
+      "proceedings_reference": {
+        "identifier": "v306/lee26y",
+        "issue": 225
+      }
+    },
+    {
+      "work_id": "KWRK-000397",
+      "registration": "new",
+      "title": "HumanLM: Simulating Users with State Alignment Beats Response Imitation",
+      "arxiv_revision": "2603.03303v1",
+      "source_url": "https://arxiv.org/abs/2603.03303v1",
+      "pdf_sha256": "d7f1fa87ee4a70f5577518babeee74680dd6d27ab7c712bafd3ee2bc74727910",
+      "explicit_references": {
+        "2603.03303": [
+          77,
+          312,
+          313
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000193",
+      "registration": "existing",
+      "title": "Thinking Deeper, Not Longer: Memory-Efficient Test-Time Reasoning with Depth-Recurrent Transformers for Compositional Generalization",
+      "arxiv_revision": "2603.21676v2",
+      "source_url": "https://arxiv.org/abs/2603.21676v2",
+      "pdf_sha256": "ac05371e025f73055c8f7faebb240f3c02c8f8e4c6661e3b9de01fb810de0a29",
+      "explicit_references": {
+        "2603.21676v2": [
+          180
+        ]
+      },
+      "current_work_id": "KWRK-000364"
+    },
+    {
+      "work_id": "KWRK-000189",
+      "registration": "existing",
+      "title": "Stability and Generalization in Looped Transformers",
+      "arxiv_revision": "2604.15259v2",
+      "source_url": "https://arxiv.org/abs/2604.15259v2",
+      "pdf_sha256": "800642a2b9ac1c686940bbcf8ac577c81c6fc7adbae57ef84583c32ccb2184b4",
+      "explicit_references": {
+        "2604.15259v2": [
+          180
+        ]
+      },
+      "current_work_id": "KWRK-000362"
+    },
+    {
+      "work_id": "KWRK-000191",
+      "registration": "existing",
+      "title": "Simply Stabilizing the Loop via Fully Looped Transformer",
+      "arxiv_revision": "2605.18797v1",
+      "source_url": "https://arxiv.org/abs/2605.18797v1",
+      "pdf_sha256": "70ae042b51753af8706e518ef3dd97a96fb4f097bda6694fe3305a72654a2455",
+      "explicit_references": {
+        "2605.18797v1": [
+          180
+        ]
+      },
+      "historical_work_url": "https://arxiv.org/abs/2605.18797v2",
+      "current_work_id": "KWRK-000374"
+    },
+    {
+      "work_id": "KWRK-000055",
+      "registration": "existing",
+      "title": "Latent Cache Flow: Model-to-Model Communication Without Text",
+      "arxiv_revision": "2605.22863v2",
+      "source_url": "https://arxiv.org/abs/2605.22863v2",
+      "pdf_sha256": "2a9db5425c91f8405b0b074b1fc75a5cbb56ac67fc6d15e8fd53621b6bfda0dd",
+      "explicit_references": {
+        "2605.22863v2": [
+          151,
+          154
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000347",
+      "registration": "existing",
+      "title": "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models",
+      "arxiv_revision": "2605.26733v1",
+      "source_url": "https://arxiv.org/abs/2605.26733v1",
+      "pdf_sha256": "20791f73ae2d2f58b00150acd17f106177493327898277bab4efb90080e2d8db",
+      "explicit_references": {
+        "2605.26733": [
+          180
+        ]
+      },
+      "historical_work_url": "https://proceedings.mlr.press/v306/yang26t.html"
+    },
+    {
+      "work_id": "KWRK-000192",
+      "registration": "existing",
+      "title": "CART: Context-Anchored Recurrent Transformer -- A Parameter-Efficient Architecture with Learned Stability",
+      "arxiv_revision": "2606.01495v1",
+      "source_url": "https://arxiv.org/abs/2606.01495v1",
+      "pdf_sha256": "ebaffcff94fabb12f1d70d26e544c2f08556c63b8e3df80e3a08e85a96cb32ca",
+      "explicit_references": {
+        "2606.01495v1": [
+          81,
+          180
+        ]
+      },
+      "historical_work_url": "https://arxiv.org/abs/2606.01495v2"
+    },
+    {
+      "work_id": "KWRK-000365",
+      "registration": "existing",
+      "title": "A Negative Result on Cross-Model Activation Transfer in a Pythia Multi-Hop Setting",
+      "arxiv_revision": "2606.03280v2",
+      "source_url": "https://arxiv.org/abs/2606.03280v2",
+      "pdf_sha256": "2ff7a5c4d54c75b7450deb2771af8028f30f36413fb2a7a7ad412bf8e1d38cca",
+      "explicit_references": {
+        "2606.03280v2": [
+          46
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000398",
+      "registration": "new",
+      "title": "Automated Tensor Scheduling for Hybrid CPU-GPU LLM Inference on Consumer Devices",
+      "arxiv_revision": "2607.10183v2",
+      "source_url": "https://arxiv.org/abs/2607.10183v2",
+      "pdf_sha256": "f966a2ff5cfd330aab90818e886bff0be2f312dd3fffb1d9f7377621dd90b086",
+      "explicit_references": {
+        "2607.10183": [
+          122
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000209",
+      "registration": "existing",
+      "title": "Adaptive Depth in Looped Transformers: Diagnosing Learned Halting Gates and Trajectory Readouts",
+      "arxiv_revision": "2607.20519v1",
+      "source_url": "https://arxiv.org/abs/2607.20519v1",
+      "pdf_sha256": "7f58d8a85815bd163a2c6ef0eafdc0f3b3232faa514a126ee586461c3a9b964e",
+      "explicit_references": {
+        "2607.20519v1": [
+          180
+        ]
+      },
+      "current_work_id": "KWRK-000373"
+    },
+    {
+      "work_id": "KWRK-000399",
+      "registration": "new",
+      "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+      "arxiv_revision": "2607.26056v2",
+      "source_url": "https://arxiv.org/abs/2607.26056v2",
+      "pdf_sha256": "896330239bc908b83baad326665591506dd029f5982cea8fae86d2ffc7429ca7",
+      "explicit_references": {
+        "2607.26056v2": [
+          381
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000217",
+      "registration": "existing",
+      "title": "Do Latent Channels Actually Communicate? A Causal Audit of Latent Multi-Agent LLM",
+      "arxiv_revision": "2607.26773v1",
+      "source_url": "https://arxiv.org/abs/2607.26773v1",
+      "pdf_sha256": "8486bb8ba0e8441b577b0cf696d5ab6eccb8436c29e0584a1b2f55714994ca8a",
+      "explicit_references": {
+        "2607.26773v1": [
+          46
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000400",
+      "registration": "new",
+      "title": "Inducing language models to assert their own consciousness restores human beliefs and values",
+      "arxiv_revision": "2607.28607v2",
+      "source_url": "https://arxiv.org/abs/2607.28607v2",
+      "pdf_sha256": "c6ead8ce494cb89e3c9268398395343b58eda50bf4bc84b80422e93a2e823958",
+      "explicit_references": {
+        "2607.28607": [
+          41,
+          77,
+          152,
+          153
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000103",
+      "registration": "existing",
+      "title": "When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs",
+      "arxiv_revision": "2608.04893v2",
+      "source_url": "https://arxiv.org/abs/2608.04893v2",
+      "pdf_sha256": "f59ee8c6ee0258c64e238cb3111733e305c0ce1599c5f63bfad11cbb29ff22ac",
+      "explicit_references": {
+        "2608.04893v2": [
+          46
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000211",
+      "registration": "existing",
+      "title": "Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching",
+      "arxiv_revision": "2608.09444v2",
+      "source_url": "https://arxiv.org/abs/2608.09444v2",
+      "pdf_sha256": "e9b4b0e2f898effa4836fb9eeb1e863c69107a3300cd0e2c7c8a2eb90812dd86",
+      "explicit_references": {
+        "2608.09444v2": [
+          81
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000051",
+      "registration": "existing",
+      "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models",
+      "arxiv_revision": "2608.20617v1",
+      "source_url": "https://arxiv.org/abs/2608.20617v1",
+      "pdf_sha256": "29082138a262167c8c999b82c8bb31527a579a78942581dd9fb94057211441c7",
+      "explicit_references": {
+        "2608.20617v1": [
+          151,
+          154
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000401",
+      "registration": "new",
+      "title": "Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement",
+      "arxiv_revision": "2609.01481v1",
+      "source_url": "https://arxiv.org/abs/2609.01481v1",
+      "pdf_sha256": "df751fdde08a18788eba2653a65c51dabdefdc89dcb28f6f612721e4bf57243b",
+      "explicit_references": {
+        "2609.01481": [
+          65
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000402",
+      "registration": "new",
+      "title": "Language Models Can Control Their Own Attention",
+      "arxiv_revision": "2609.02737v2",
+      "source_url": "https://arxiv.org/abs/2609.02737v2",
+      "pdf_sha256": "e5f9a8d13f8592625f0cb34201da69096219e9f557f0976f053775ca89eef662",
+      "explicit_references": {
+        "2609.02737": [
+          115
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000403",
+      "registration": "new",
+      "title": "The Pain Axis: LLMs Represent Self-Directed Harm and Act on It",
+      "arxiv_revision": "2609.16247v2",
+      "source_url": "https://arxiv.org/abs/2609.16247v2",
+      "pdf_sha256": "fa4b2bb4b9b6a2bf6ccb044c815799d7eaa2bd7bd9ac4ad77be1ab1eda53450e",
+      "explicit_references": {
+        "2609.16247v2": [
+          41
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000404",
+      "registration": "new",
+      "title": "How Model Growth, Recursion, and Boundary Operators Influence Scaling Exponents",
+      "arxiv_revision": "2609.19107v2",
+      "source_url": "https://arxiv.org/abs/2609.19107v2",
+      "pdf_sha256": "56e3ead36234eb1a3364fe87021dcb505af1e71eb556a00adea3f507a7a5a832",
+      "explicit_references": {
+        "2609.19107": [
+          81
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000210",
+      "registration": "existing",
+      "title": "Prediction Dynamics in Depth-Recurrent Language Models",
+      "arxiv_revision": "2609.21383v1",
+      "source_url": "https://arxiv.org/abs/2609.21383v1",
+      "pdf_sha256": "f04e7c44d1df36081eb428444a3964cb2668d242335703ca911b2ccaaac2ddc7",
+      "explicit_references": {
+        "2609.21383v1": [
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000188",
+      "registration": "existing",
+      "title": "What Makes Recurrence Effective in Looped Language Models?",
+      "arxiv_revision": "2609.36636v1",
+      "source_url": "https://arxiv.org/abs/2609.36636v1",
+      "pdf_sha256": "bc9a187faff238198124f4aac6dc739935e3955a59271b9de45e0185a529c600",
+      "explicit_references": {
+        "2609.36636v1": [
+          81,
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000405",
+      "registration": "new",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "arxiv_revision": "2609.37693v1",
+      "source_url": "https://arxiv.org/abs/2609.37693v1",
+      "pdf_sha256": "ea480cbecba86079ee2581870f8c7c9044d0e93ae7c0ae5cbfdd7277219ac34b",
+      "explicit_references": {
+        "2609.37693": [
+          344,
+          348
+        ],
+        "2609.37693v1": [
+          344,
+          348
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000052",
+      "registration": "existing",
+      "title": "Local Support Learning",
+      "arxiv_revision": "2610.02126v1",
+      "source_url": "https://arxiv.org/abs/2610.02126v1",
+      "pdf_sha256": "1acb3e91dc7668f4e7f93d748393299bf37e1ceb32c857b9f351bf1cd5c87bcc",
+      "explicit_references": {
+        "2610.02126": [
+          50,
+          189
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000039",
+      "registration": "existing",
+      "title": "Decoding Looped Transformers Better for (Almost) Free",
+      "arxiv_revision": "2610.02185v1",
+      "source_url": "https://arxiv.org/abs/2610.02185v1",
+      "pdf_sha256": "ea3f4126a96cfe11b752c7ccfc6aa6b14c844952488ccfeac5ebd939517cd334",
+      "explicit_references": {
+        "2610.02185": [
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000406",
+      "registration": "new",
+      "title": "Recursive Self-Improvement through Multi-Agent Self-Supervision",
+      "arxiv_revision": "2610.12176v1",
+      "source_url": "https://arxiv.org/abs/2610.12176v1",
+      "pdf_sha256": "9018fa312c4dac659426fab2b304357593f5f4ad7886d73589f34dd06012f282",
+      "explicit_references": {
+        "2610.12176v1": [
+          232,
+          233
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000175",
+      "registration": "existing",
+      "title": "Lyapunov spectrum of random neural networks",
+      "arxiv_revision": "2610.12426v1",
+      "source_url": "https://arxiv.org/abs/2610.12426v1",
+      "pdf_sha256": "0cb69a62c9799b2b9380a1feb3336e9ed006f12ade1cb2041e519e08c22b920f",
+      "explicit_references": {
+        "2610.12426": [
+          81,
+          180
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000407",
+      "registration": "new",
+      "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
+      "arxiv_revision": "2610.14162v1",
+      "source_url": "https://arxiv.org/abs/2610.14162v1",
+      "pdf_sha256": "708a029c7f53d4f9f04ca5c93865afc9b3b5414acab3d7d9b887f313d04a5b4d",
+      "explicit_references": {
+        "2610.14162": [
+          166
+        ],
+        "2610.14162v1": [
+          375,
+          376,
+          377
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000408",
+      "registration": "new",
+      "title": "Swarm Telepathy: Prefill-Free KV-Cache Transfer Across Families",
+      "arxiv_revision": "2610.15095v1",
+      "source_url": "https://arxiv.org/abs/2610.15095v1",
+      "pdf_sha256": "de7cf352056e22820ac1bbdafd95d32aba06a2f499c1bf668e88cd81b5d98545",
+      "explicit_references": {
+        "2610.15095v1": [
+          46,
+          308
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000409",
+      "registration": "new",
+      "title": "Do agents need to sleep?",
+      "arxiv_revision": "2611.02216v2",
+      "source_url": "https://arxiv.org/abs/2611.02216v2",
+      "pdf_sha256": "1f5817ebf43861000148f6a2c5c3aa25c3a4f340c13a5b73db4fa902a19be3ae",
+      "explicit_references": {
+        "2611.02216": [
+          409
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000410",
+      "registration": "new",
+      "title": "e-means: outperforming k-means (in one-tenth the epochs)",
+      "arxiv_revision": "2611.09501v1",
+      "source_url": "https://arxiv.org/abs/2611.09501v1",
+      "pdf_sha256": "94bc2768882d3100f2a20b4b9e46d626c54bafda6cf712120abb25846be0a411",
+      "explicit_references": {
+        "2611.09501v1": [
+          49,
+          202,
+          205,
+          215,
+          223
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000411",
+      "registration": "new",
+      "title": "Model Carving: Training Transformers That Optimize Their Own Topology",
+      "arxiv_revision": "2611.27962v1",
+      "source_url": "https://arxiv.org/abs/2611.27962v1",
+      "pdf_sha256": "91c058c18c8a57f673a861d20b2f52ac8047487ef11f64890d497b9c04705131",
+      "explicit_references": {
+        "2611.27962": [
+          205
+        ],
+        "2611.27962v1": [
+          205,
+          314
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000412",
+      "registration": "new",
+      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "arxiv_revision": "2612.15100v1",
+      "source_url": "https://arxiv.org/abs/2612.15100v1",
+      "pdf_sha256": "5ddaa01ab17bab702e57e96bebc063147abd42cce3379998febac536c92f9f65",
+      "explicit_references": {
+        "2612.15100v1": [
+          304
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000413",
+      "registration": "new",
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "arxiv_revision": "2612.17084v1",
+      "source_url": "https://arxiv.org/abs/2612.17084v1",
+      "pdf_sha256": "5763977980566eb0f62a446ce76a30bc55dabb54345e339d38ca20ad5f31c19b",
+      "explicit_references": {
+        "2612.17084v1": [
+          382
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000414",
+      "registration": "new",
+      "title": "360{\\deg}-JEPA: Latent Prediction Is All You Need",
+      "arxiv_revision": "2612.22573v1",
+      "source_url": "https://arxiv.org/abs/2612.22573v1",
+      "pdf_sha256": "5e0b5aa0a9119ff44281c0b8dad0ccb442dd87480990bbeb209cc94b50368d20",
+      "explicit_references": {
+        "2612.22573v1": [
+          381
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000415",
+      "registration": "new",
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "arxiv_revision": "2612.25075v1",
+      "source_url": "https://arxiv.org/abs/2612.25075v1",
+      "pdf_sha256": "edf84a745bcd9033544ecc300c49ad2687f6679ddf9f125c44a9df2c84dca076",
+      "explicit_references": {
+        "2612.25075v1": [
+          166,
+          367
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000416",
+      "registration": "new",
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "arxiv_revision": "2612.32252v1",
+      "source_url": "https://arxiv.org/abs/2612.32252v1",
+      "pdf_sha256": "e30f6482ebbd51f93413997cd676f5c5317e4de6e53cfc9bfcd9ebb47af7c6d0",
+      "explicit_references": {
+        "2612.32252": [
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443
+        ]
+      }
+    },
+    {
+      "work_id": "KWRK-000417",
+      "registration": "new",
+      "title": "BitDistiller: Unleashing the Potential of Sub-4-Bit LLMs via Self-Distillation",
+      "arxiv_revision": "2402.10631v1",
+      "source_url": "https://arxiv.org/abs/2402.10631v1",
+      "pdf_sha256": "4086a00203a6d4724748d2f39a245a68f85818fa1d55072c1a3ab52d318995a2",
+      "proceedings_reference": {
+        "identifier": "2024.acl-long.7",
+        "issue": 226
+      }
+    },
+    {
+      "work_id": "KWRK-000418",
+      "registration": "new",
+      "title": "EfficientQAT: Efficient Quantization-Aware Training for Large Language Models",
+      "arxiv_revision": "2407.11062v3",
+      "source_url": "https://arxiv.org/abs/2407.11062v3",
+      "pdf_sha256": "e4036f5b554fa94299121ad68a974ebd91eb23dae8200fa6f921159fabef80e9",
+      "proceedings_reference": {
+        "identifier": "2025.acl-long.498",
+        "issue": 226
+      }
+    },
+    {
+      "work_id": "KWRK-000266",
+      "registration": "existing",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "arxiv_revision": "2106.09685v2",
+      "source_url": "https://arxiv.org/abs/2106.09685v2",
+      "pdf_sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+      "repository_path": "docs/colab-training-proposal.md"
+    },
+    {
+      "work_id": "KWRK-000332",
+      "registration": "existing",
+      "title": "Attention Is All You Need",
+      "arxiv_revision": "1706.03762v7",
+      "source_url": "https://arxiv.org/abs/1706.03762v7",
+      "pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "repository_path": "docs/design/android-fleet-preview.html"
+    },
+    {
+      "work_id": "KWRK-000419",
+      "registration": "new",
+      "title": "Studying Large Language Model Generalization with Influence Functions",
+      "arxiv_revision": "2308.03296v1",
+      "source_url": "https://arxiv.org/abs/2308.03296v1",
+      "pdf_sha256": "74cc21aa67ba7f4309982321f1ef76b26e60c3b9359832696bef918df4cff66e",
+      "selected_from_bibliographies": [
+        "2411.12580"
+      ]
+    },
+    {
+      "work_id": "KWRK-000420",
+      "registration": "new",
+      "title": "Understanding Transformer Reasoning Capabilities via Graph Algorithms",
+      "arxiv_revision": "2405.18512v1",
+      "source_url": "https://arxiv.org/abs/2405.18512v1",
+      "pdf_sha256": "87d769b91fd694218be4c21f9765a799a1821d35bdf23fc92be65e84fa7644ab",
+      "selected_from_bibliographies": [
+        "2410.19034"
+      ]
+    },
+    {
+      "work_id": "KWRK-000421",
+      "registration": "new",
+      "title": "Memorization Through the Lens of Curvature of Loss Function Around Samples",
+      "arxiv_revision": "2307.05831v2",
+      "source_url": "https://arxiv.org/abs/2307.05831v2",
+      "pdf_sha256": "33919cf161ecfbbaa4d823f0cb696f4756dfe2fc4600d99b5050f49bd1505918",
+      "selected_from_bibliographies": [
+        "2510.24256"
+      ]
+    },
+    {
+      "work_id": "KWRK-000422",
+      "registration": "new",
+      "title": "Reasoning or Reciting? Exploring the Capabilities and Limitations of Language Models Through Counterfactual Tasks",
+      "arxiv_revision": "2307.02477v3",
+      "source_url": "https://arxiv.org/abs/2307.02477v3",
+      "pdf_sha256": "c7e3f360460c7a66c6d1329891aabebf7bff4e1ef4ee67896538d803d5dec75b",
+      "selected_from_bibliographies": [
+        "2410.23123",
+        "2411.12580"
+      ]
+    },
+    {
+      "work_id": "KWRK-000423",
+      "registration": "new",
+      "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+      "arxiv_revision": "2410.05229v2",
+      "source_url": "https://arxiv.org/abs/2410.05229v2",
+      "pdf_sha256": "f882456376c6d89fbf6c7987211a3e7bc124332d8d1152e208e801f9bb791706",
+      "selected_from_bibliographies": [
+        "2410.23123"
+      ]
+    },
+    {
+      "work_id": "KWRK-000424",
+      "registration": "new",
+      "title": "Memory Layers at Scale",
+      "arxiv_revision": "2412.09764v2",
+      "source_url": "https://arxiv.org/abs/2412.09764v2",
+      "pdf_sha256": "8928f823d2d6db370c10ee7644102f408e94cbeba91d7ca8de9b50b88c520b8f",
+      "selected_from_bibliographies": [
+        "2510.02375",
+        "2601.07372"
+      ]
+    },
+    {
+      "work_id": "KWRK-000425",
+      "registration": "new",
+      "title": "Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks",
+      "arxiv_revision": "2507.01297v2",
+      "source_url": "https://arxiv.org/abs/2507.01297v2",
+      "pdf_sha256": "a41243f3e08094f0eba30d751bb92beb6256536a82f5f770d2040c99c882c934",
+      "selected_from_bibliographies": [
+        "2510.02375"
+      ]
+    },
+    {
+      "work_id": "KWRK-000426",
+      "registration": "new",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "arxiv_revision": "2005.11401v4",
+      "source_url": "https://arxiv.org/abs/2005.11401v4",
+      "pdf_sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+      "selected_from_bibliographies": [
+        "2510.02375"
+      ]
+    },
+    {
+      "work_id": "KWRK-000427",
+      "registration": "new",
+      "title": "Improving language models by retrieving from trillions of tokens",
+      "arxiv_revision": "2112.04426v3",
+      "source_url": "https://arxiv.org/abs/2112.04426v3",
+      "pdf_sha256": "1b3e89b589b73d51ca76cb7d98f22fa5438f8b13e05363613bc6b3199f9777f4",
+      "selected_from_bibliographies": [
+        "2510.02375",
+        "2601.07372"
+      ]
+    },
+    {
+      "work_id": "KWRK-000291",
+      "registration": "existing",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "arxiv_revision": "2310.08560v2",
+      "source_url": "https://arxiv.org/abs/2310.08560v2",
+      "pdf_sha256": "9f674bcff69c86f11c813dcfad613d8841f5f8ed17979e3c4df06a91df7762e0",
+      "named_prior_art_issues": [
+        119
+      ]
+    },
+    {
+      "work_id": "KWRK-000428",
+      "registration": "new",
+      "title": "Recursive Agent Harnesses",
+      "arxiv_revision": "2606.13643v1",
+      "source_url": "https://arxiv.org/abs/2606.13643v1",
+      "pdf_sha256": "3aa2c168cb156428af1c13495e93552e6bd1f8720b05c10255184c0c3e9d5534",
+      "named_prior_art_issues": [
+        118,
+        119
+      ]
+    },
+    {
+      "work_id": "KWRK-000429",
+      "registration": "new",
+      "title": "Speculative Actions: A Lossless Framework for Faster Agentic Systems",
+      "arxiv_revision": "2510.04371v2",
+      "source_url": "https://arxiv.org/abs/2510.04371v2",
+      "pdf_sha256": "022eb41fc79c9bbc9e2cb89ac882be706778328090bee13f4fd2add778974911",
+      "named_prior_art_issues": [
+        118
+      ]
+    },
+    {
+      "work_id": "KWRK-000430",
+      "registration": "new",
+      "title": "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving",
+      "arxiv_revision": "2603.18897v4",
+      "source_url": "https://arxiv.org/abs/2603.18897v4",
+      "pdf_sha256": "d88809bf18fa8f30bedcaca48b748a94c7418c0474cd43e79cd194e4ae24df52",
+      "named_prior_art_issues": [
+        118
+      ]
+    },
+    {
+      "work_id": "KWRK-000431",
+      "registration": "new",
+      "title": "Sherlock: Reliable and Efficient Agentic Workflow Execution",
+      "arxiv_revision": "2511.00330v1",
+      "source_url": "https://arxiv.org/abs/2511.00330v1",
+      "pdf_sha256": "8c6fc9b8fde6123dc0ce67f0ed347373b249b76a1dfb00315cbfe739446a79aa",
+      "named_prior_art_issues": [
+        118
+      ]
+    },
+    {
+      "work_id": "KWRK-000432",
+      "registration": "new",
+      "title": "LittleBit: Ultra Low-Bit Quantization via Latent Factorization",
+      "arxiv_revision": "2506.13771v5",
+      "source_url": "https://arxiv.org/abs/2506.13771v5",
+      "pdf_sha256": "54508221ea5b5d77d98012cbd0b4f5f08351523a4a1b58d85f7f32691bf63ea8",
+      "named_prior_art_issues": [
+        225,
+        226
+      ]
+    },
+    {
+      "work_id": "KWRK-000433",
+      "registration": "new",
+      "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "arxiv_revision": "2004.12832v2",
+      "source_url": "https://arxiv.org/abs/2004.12832v2",
+      "pdf_sha256": "2e487d9b96e3c2e5e286d843e98a066adc0442faa3a6e8ddbd1771221bf9ae14",
+      "named_prior_art_issues": [
+        339
+      ]
+    },
+    {
+      "work_id": "KWRK-000434",
+      "registration": "new",
+      "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+      "arxiv_revision": "2306.00978v6",
+      "source_url": "https://arxiv.org/abs/2306.00978v6",
+      "pdf_sha256": "6e35c8fe7af1f18a5c48dd2524629d859a2013a91d4b3666b554705287a17764",
+      "named_prior_art_issues": [
+        226
+      ]
+    },
+    {
+      "work_id": "KWRK-000435",
+      "registration": "new",
+      "title": "Recursive Language Models Meet Uncertainty: The Surprising Effectiveness of Self-Reflective Program Search for Long Context",
+      "arxiv_revision": "2603.15653v1",
+      "source_url": "https://arxiv.org/abs/2603.15653v1",
+      "pdf_sha256": "c5bf64a4a8f944e7a78fe7be5fb0d8f020ba91c14027e9072e1aedf43855f136",
+      "surrounding_research": true
+    },
+    {
+      "work_id": "KWRK-000287",
+      "registration": "existing",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "arxiv_revision": "2307.03172v3",
+      "source_url": "https://arxiv.org/abs/2307.03172v3",
+      "pdf_sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+      "surrounding_research": true
+    },
+    {
+      "work_id": "KWRK-000032",
+      "registration": "existing",
+      "title": "An Empirical Study of Speculative Decoding for Small Language Models",
+      "source_url": "https://aclanthology.org/2026.eacl-long.255/",
+      "issues": [
+        165
+      ]
+    },
+    {
+      "work_id": "KWRK-000214",
+      "registration": "existing",
+      "title": "Functional Alignment Can Mislead: Examining Model Stitching",
+      "source_url": "https://proceedings.mlr.press/v267/smith25a.html",
+      "issues": [
+        46
+      ]
+    },
+    {
+      "work_id": "KWRK-000356",
+      "registration": "existing",
+      "title": "Fast and Robust Early-Exiting Framework for Autoregressive Language Models with Synchronized Parallel Decoding",
+      "source_url": "https://aclanthology.org/2023.emnlp-main.362/",
+      "issues": [
+        81
+      ]
+    },
+    {
+      "work_id": "KWRK-000056",
+      "registration": "existing",
+      "title": "Parcae: Scaling Laws For Stable Looped Language Models",
+      "source_url": "https://arxiv.org/abs/2604.12946v1",
+      "issues": [
+        180
+      ]
+    },
+    {
+      "work_id": "KWRK-000060",
+      "registration": "existing",
+      "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
+      "source_url": "https://aleph-alpha.com/downloads/tech-report.pdf",
+      "issues": [
+        48,
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000066",
+      "registration": "existing",
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "source_url": "https://arxiv.org/abs/1701.06538v1",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000067",
+      "registration": "existing",
+      "title": "Unified Scaling Laws for Routed Language Models",
+      "source_url": "https://arxiv.org/abs/2202.01169v2",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000068",
+      "registration": "existing",
+      "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+      "source_url": "https://arxiv.org/abs/2401.06066v1",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000069",
+      "registration": "existing",
+      "title": "Scaling Laws for Fine-Grained Mixture of Experts",
+      "source_url": "https://arxiv.org/abs/2402.07871v1",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000070",
+      "registration": "existing",
+      "title": "Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models",
+      "source_url": "https://arxiv.org/abs/2501.12370v3",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000071",
+      "registration": "existing",
+      "title": "Towards Greater Leverage: Scaling Laws for Efficient Mixture-of-Experts Language Models",
+      "source_url": "https://arxiv.org/abs/2507.17702v4",
+      "issues": [
+        203
+      ]
+    },
+    {
+      "work_id": "KWRK-000275",
+      "registration": "existing",
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2211.17192v2",
+      "issues": [
+        165
+      ]
+    },
+    {
+      "work_id": "KWRK-000436",
+      "registration": "new",
+      "title": "Modular Anatomical AI: Autonomous 7-Organ Composition, Machine-Discovered Lie-Group Organs, and Real-World Prose Mastery on a Quantized 55.5B Host",
+      "source_url": "https://github.com/jacksonjp0311-gif/cortex-artificial-cognition/blob/d5c3c5aff033762ca688f9624947e5563ffdb94e/docs/modular-anatomical-ai.html",
+      "issues": [
+        47,
+        383
+      ]
+    }
+  ]
+}

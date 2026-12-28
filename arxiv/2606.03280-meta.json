@@ -1,0 +1,19 @@
+{
+  "id": "2606.03280v2",
+  "title": "A Negative Result on Cross-Model Activation Transfer in a Pythia Multi-Hop Setting",
+  "authors": [
+    "Peiyan Zhang",
+    "Jason Xin"
+  ],
+  "published": "2026-06-02",
+  "updated": "2026-06-05T14:15:49Z",
+  "categories": [
+    "cs.AI"
+  ],
+  "primary_category": "cs.AI",
+  "abstract": "Recent work shows that language models can transmit behavioural traits through hidden signals in generated data during training. We ask whether a different activation-mediated channel is viable: can one language model communicate a useful intermediate reasoning state to another at inference time through a post-hoc linear activation bridge, rather than through a textual or structured-token relay? We test this question in a controlled Pythia-160M to Pythia-410M multi-hop reasoning setting. A linear translation layer learns a strong normalized-space map between sender and receiver hidden states, with normalized cosine similarity near 0.97 across seeds. However, when the translated activations are injected into the receiver at inference time, they do not improve downstream answering. Low-strength additive injection remains near the no-injection baseline, with confidence intervals that cross zero. Replacement-style injection is consistently destructive, and rescaling translated vectors to the receiver hidden-state norm does not rescue performance. The result is therefore a scoped negative result: in this setting, offline representational alignment is not sufficient for useful causal communication inside the receiver.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2606.03280v2",
+    "pdf": "https://arxiv.org/pdf/2606.03280v2"
+  }
+}

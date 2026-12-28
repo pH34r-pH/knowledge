@@ -1,0 +1,27 @@
+{
+  "id": "2603.18897v4",
+  "title": "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving",
+  "authors": [
+    "Yifan Sui",
+    "Han Zhao",
+    "Rui Ma",
+    "Zhiyuan He",
+    "Hao Wang",
+    "Kaiqiang Xu",
+    "Kai Chen",
+    "Jianxun Li",
+    "Yuqing Yang"
+  ],
+  "published": "2026-03-19",
+  "updated": "2026-12-14T09:23:01Z",
+  "categories": [
+    "cs.DC",
+    "cs.AI"
+  ],
+  "primary_category": "cs.DC",
+  "abstract": "LLM-powered agents execute tasks through a sequential loop of model generation and tool execution. Existing serving systems treat tool calls as external pauses between LLM requests, leaving tool latency exposed on the critical path and scheduling returning LLM calls blind to tool execution. In practice, agent traces exhibit recurring patterns whose tool arguments often appear in session context beforehand, while tool events reveal task progress. This paper presents PASTE, a tool-aware agent-serving system that coordinates speculative tool execution with GPU scheduling. Before tool dispatch, PASTE predicts concrete tool calls from session context and executes them speculatively on idle resources while the LLM generates. It isolates speculative writes in private workspace layers and validates both the call and workspace state before adopting results. Upon tool return, PASTE uses tool events to order returning LLM calls on the GPU so saved tool time does not become queueing delay. Across five agent harnesses spanning coding, deep research, and scientific workloads, PASTE reduces mean task completion time by 19%-46% over vLLM across load levels (averaging 28% over vLLM and 27% over Agentix under heavy load), and achieves a 2.08$\\times$ reduction in observed tool wait over Speculative Actions (SpecAct).",
+  "links": {
+    "abs": "https://arxiv.org/abs/2603.18897v4",
+    "pdf": "https://arxiv.org/pdf/2603.18897v4"
+  }
+}

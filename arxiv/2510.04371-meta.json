@@ -1,0 +1,25 @@
+{
+  "id": "2510.04371v2",
+  "title": "Speculative Actions: A Lossless Framework for Faster Agentic Systems",
+  "authors": [
+    "Naimeng Ye",
+    "Arnav Ahuja",
+    "Georgios Liargkovas",
+    "Yunan Lu",
+    "Kostis Kaffes",
+    "Tianyi Peng"
+  ],
+  "published": "2025-10-05",
+  "updated": "2026-04-23T17:58:32Z",
+  "categories": [
+    "cs.AI",
+    "cs.DC",
+    "cs.MA"
+  ],
+  "primary_category": "cs.AI",
+  "abstract": "AI agents are increasingly deployed in complex, interactive environments, yet their runtime remains a major bottleneck for training, evaluation, and real-world use. Typical agent behavior unfolds sequentially, with each action requiring an API call that can incur substantial latency. For example, a game of chess between two state-of-the-art agents can take hours. We introduce Speculative Actions, a lossless acceleration framework for general agentic systems. Inspired by speculative execution in microprocessors and speculative decoding in LLM inference, our method uses faster models to predict likely future actions and execute them in parallel, committing only when predictions match. We evaluate speculative actions across gaming, e-commerce, and web search environments, and additionally study a lossy extension in an operating systems setting. Across domains, we achieve up to 55% next-action prediction accuracy, translating into up to 20% latency reductions. Finally, we present a cost-latency analysis that formalizes the tradeoff between speculative breadth and time savings. This analysis enables principled tuning and selective branch launching to ensure that multi-branch speculation delivers practical speedups without prohibitive cost growth.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2510.04371v2",
+    "pdf": "https://arxiv.org/pdf/2510.04371v2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2509.24372v3",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "authors": [
+    "Xin Qiu",
+    "Yulu Gan",
+    "Conor F. Hayes",
+    "Qiyao Liang",
+    "Yinggan Xu",
+    "Roberto Dailey",
+    "Elliot Meyerson",
+    "Babak Hodjat",
+    "Risto Miikkulainen"
+  ],
+  "published": "2025-09-29",
+  "updated": "2026-07-14T15:11:12Z",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.NE"
+  ],
+  "primary_category": "cs.LG",
+  "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2509.24372v3",
+    "pdf": "https://arxiv.org/pdf/2509.24372v3"
+  }
+}

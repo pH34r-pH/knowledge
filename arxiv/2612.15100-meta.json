@@ -1,0 +1,19 @@
+{
+  "id": "2612.15100v1",
+  "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+  "authors": [
+    "Sorrachai Yingchareonthawornchai",
+    "Goran Zuzic"
+  ],
+  "published": "2026-12-09",
+  "updated": "2026-12-09T14:56:45Z",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "abstract": "Can we derandomize hash tables? For a fixed set of keys, such a deterministic structure exists, by a classical theorem of Fredman, Koml\\'os and Szemer\\'edi. Whether one exists for a dynamic dictionary is the first problem on Thorup's list of open problems in memory of P\\u{a}tra\\c{s}cu; they regarded it as the most important derandomization problem left in theoretical computer science apart from $\\mathrm{RP} = \\mathrm{P}$. We prove that no deterministic data structure maintains a set of $N$ keys from a universe of size $N^2$ in $O(N)$ words of memory with constant time per insertion and lookup, not even amortized. In fact, we prove a stronger bound in the cell-probe model. Starting from the empty set, there exists a sequence of $O(N)$ insertions and lookups that takes $\\Omega(N\\log\\log\\log N)$ time. The bound follows from a trade-off: if lookups take constant time, then insertions take polynomial time. Lower bounds of this kind were known for restricted classes of hashing schemes. We also completely classify the key lengths for which constant time is possible: keys of at most $\\log N + O(\\log\\log N)$ bits and keys of $N^{\\Omega(1)}$ bits, and no others. The proof uses an adversary that looks at the contents of the memory before it chooses the next operation. All main results have been formally verified in Lean.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2612.15100v1",
+    "pdf": "https://arxiv.org/pdf/2612.15100v1"
+  }
+}

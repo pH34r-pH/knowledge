@@ -15,8 +15,8 @@
   },
   "coverage": {
     "KWRK_records_before_reconciliation": 80,
-    "KWRK_records_current": 374,
-    "KWRK_records_added_after_identity_checks": 294,
+    "KWRK_records_current": 436,
+    "KWRK_records_added_after_identity_checks": 356,
     "DLS_audit_records": 75,
     "matched_identity_count": 2,
     "baseline_union_rows": 153,
@@ -27,7 +27,7 @@
     "nonpaper_source_pointers": 14,
     "unresolved_names_only": 14,
     "provisional_influence_unverified_candidates": 12,
-    "metadata_field_discrepancies": 34
+    "metadata_field_discrepancies": 35
   },
   "field_discrepancies": [
     {
@@ -519,6 +519,35 @@
                 {
                   "type": "ExternalWork",
                   "id": "KWRK-000346"
+                }
+              ]
+            }
+          ],
+          "resolution": "Both public metadata values are retained; the difference is not adjudicated by this identity crosswalk."
+        }
+      ]
+    },
+    {
+      "canonical_key": "arxiv:2603.18897",
+      "fields": [
+        {
+          "field": "title",
+          "variants": [
+            {
+              "value": "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving (PASTE)",
+              "sources": [
+                {
+                  "type": "reviewed_transfer_payload",
+                  "canonical_key": "arxiv:2603.18897"
+                }
+              ]
+            },
+            {
+              "value": "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving",
+              "sources": [
+                {
+                  "type": "ExternalWork",
+                  "id": "KWRK-000430"
                 }
               ]
             }
@@ -1032,17 +1061,17 @@
   "input_snapshots": [
     {
       "path": "references/external/works.jsonl",
-      "sha256": "7e17894770ab3ffa5bac8af16c540e13f1df252830eccdf141d8e59034efd197",
-      "record_count": 374
+      "sha256": "6a3a42fa84adea3198b2d55a4d5fbe41cf8e11d1194624249c9a7fadedefd7ef",
+      "record_count": 436
     },
     {
       "path": "reports/domain-scaling-lab-literature-audit-2026-09-01.json",
-      "sha256": "f65dcd576c4362ad15fd0f66b68cd92d4c196283a9eaf6677414f28c57c530aa",
+      "sha256": "9403f66fdc4c1445a9f78201bb752d891dcead1569275d61878565c682f6c942",
       "record_count": 75
     },
     {
       "path": "reports/research-identity-reconciliation-input-2026-10-07.json",
-      "sha256": "a8250b15cbf90d8841ef210cbd9b471fc333b871b7fe6b15a425f86ff57c9e09",
+      "sha256": "29744cb00c821ecac9d69e11f43602fd854580641bbaf592cdcc7b68f534733e",
       "record_count": 33
     }
   ],
@@ -3043,9 +3072,17 @@
       "canonical_key": "arxiv:2208.03306",
       "title": "Branch-Train-Merge: Embarrassingly Parallel Training of Expert Language Models",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Margaret Li",
+        "Suchin Gururangan",
+        "Tim Dettmers",
+        "Mike Lewis",
+        "Tim Althoff",
+        "Noah A. Smith",
+        "Luke Zettlemoyer"
+      ],
+      "publication_date": "2022-08-05",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2208.03306"
       },
@@ -3055,18 +3092,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2208.03306v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000382",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2208.03306"
+        "arxiv:2208.03306",
+        "title-author:branch train merge embarrassingly parallel training of expert language models|margaret li"
       ]
     },
     {
@@ -3572,9 +3616,14 @@
       "canonical_key": "arxiv:2312.12456",
       "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Yixin Song",
+        "Zeyu Mi",
+        "Haotong Xie",
+        "Haibo Chen"
+      ],
+      "publication_date": "2023-12-16",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2312.12456"
       },
@@ -3584,18 +3633,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2312.12456v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000384",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2312.12456"
+        "arxiv:2312.12456",
+        "title-author:powerinfer fast large language model serving with a consumer grade gpu|yixin song"
       ]
     },
     {
@@ -3696,9 +3752,15 @@
       "canonical_key": "arxiv:2401.14361",
       "title": "MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Leyang Xue",
+        "Yao Fu",
+        "Zhan Lu",
+        "Luo Mai",
+        "Mahesh Marina"
+      ],
+      "publication_date": "2024-01-25",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2401.14361"
       },
@@ -3708,18 +3770,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2401.14361v3"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000385",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2401.14361"
+        "arxiv:2401.14361",
+        "title-author:moe infinity efficient moe inference on personal machines with sparsity aware expert cache|leyang xue"
       ]
     },
     {
@@ -3841,9 +3910,15 @@
       "canonical_key": "arxiv:2402.07033",
       "title": "Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Keisuke Kamahori",
+        "Tian Tang",
+        "Yile Gu",
+        "Kan Zhu",
+        "Baris Kasikci"
+      ],
+      "publication_date": "2024-02-10",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2402.07033"
       },
@@ -3853,18 +3928,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2402.07033v3"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000386",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2402.07033"
+        "arxiv:2402.07033",
+        "title-author:fiddler cpu gpu orchestration for fast inference of mixture of experts models|keisuke kamahori"
       ]
     },
     {
@@ -3960,9 +4042,21 @@
       "canonical_key": "arxiv:2403.07816",
       "title": "Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Sainbayar Sukhbaatar",
+        "Olga Golovneva",
+        "Vasu Sharma",
+        "Hu Xu",
+        "Xi Victoria Lin",
+        "Baptiste Rozière",
+        "Jacob Kahn",
+        "Daniel Li",
+        "Wen-tau Yih",
+        "Jason Weston",
+        "Xian Li"
+      ],
+      "publication_date": "2024-03-12",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2403.07816"
       },
@@ -3972,27 +4066,43 @@
       "source_urls": [
         "https://arxiv.org/abs/2403.07816v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000387",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2403.07816"
+        "arxiv:2403.07816",
+        "title-author:branch train mix mixing expert llms into a mixture of experts llm|sainbayar sukhbaatar"
       ]
     },
     {
       "canonical_key": "arxiv:2407.07000",
       "title": "Etalon: Holistic Performance Evaluation Framework for LLM Inference Systems",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Amey Agrawal",
+        "Anmol Agarwal",
+        "Nitin Kedia",
+        "Jayashree Mohan",
+        "Souvik Kundu",
+        "Nipun Kwatra",
+        "Ramachandran Ramjee",
+        "Alexey Tumanov"
+      ],
+      "publication_date": "2024-07-09",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2407.07000"
       },
@@ -4002,18 +4112,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2407.07000v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000389",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2407.07000"
+        "arxiv:2407.07000",
+        "title-author:etalon holistic performance evaluation framework for llm inference systems|amey agrawal"
       ]
     },
     {
@@ -4294,9 +4411,17 @@
       "canonical_key": "arxiv:2412.18934",
       "title": "Dovetail: A CPU/GPU Heterogeneous Speculative Decoding for LLM inference",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Libo Zhang",
+        "Zhaoning Zhang",
+        "Baizhou Xu",
+        "Rui Li",
+        "Zhiliang Tian",
+        "Songzhu Mei",
+        "Dongsheng Li"
+      ],
+      "publication_date": "2024-12-25",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2412.18934"
       },
@@ -4306,18 +4431,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2412.18934v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000390",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2412.18934"
+        "arxiv:2412.18934",
+        "title-author:dovetail a cpu gpu heterogeneous speculative decoding for llm inference|libo zhang"
       ]
     },
     {
@@ -4447,9 +4579,14 @@
       "canonical_key": "arxiv:2503.00784",
       "title": "DuoDecoding: Hardware-aware Heterogeneous Speculative Decoding with Dynamic Multi-Sequence Drafting",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Kai Lv",
+        "Honglin Guo",
+        "Qipeng Guo",
+        "Xipeng Qiu"
+      ],
+      "publication_date": "2025-03-02",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2503.00784"
       },
@@ -4459,18 +4596,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2503.00784v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000391",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2503.00784"
+        "arxiv:2503.00784",
+        "title-author:duodecoding hardware aware heterogeneous speculative decoding with dynamic multi sequence drafting|kai lv"
       ]
     },
     {
@@ -4680,9 +4824,16 @@
       "canonical_key": "arxiv:2510.04371",
       "title": "Speculative Actions: A Lossless Framework for Faster Agentic Systems",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Naimeng Ye",
+        "Arnav Ahuja",
+        "Georgios Liargkovas",
+        "Yunan Lu",
+        "Kostis Kaffes",
+        "Tianyi Peng"
+      ],
+      "publication_date": "2025-10-05",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2510.04371"
       },
@@ -4692,27 +4843,44 @@
       "source_urls": [
         "https://arxiv.org/abs/2510.04371v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000429",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2510.04371"
+        "arxiv:2510.04371",
+        "title-author:speculative actions a lossless framework for faster agentic systems|naimeng ye"
       ]
     },
     {
       "canonical_key": "arxiv:2511.00330",
       "title": "Sherlock: Reliable and Efficient Agentic Workflow Execution",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Yeonju Ro",
+        "Haoran Qiu",
+        "Íñigo Goiri",
+        "Rodrigo Fonseca",
+        "Ricardo Bianchini",
+        "Aditya Akella",
+        "Zhangyang Wang",
+        "Mattan Erez",
+        "Esha Choukse"
+      ],
+      "publication_date": "2025-11-01",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2511.00330"
       },
@@ -4722,18 +4890,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2511.00330v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000431",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2511.00330"
+        "arxiv:2511.00330",
+        "title-author:sherlock reliable and efficient agentic workflow execution|yeonju ro"
       ]
     },
     {
@@ -4856,9 +5031,13 @@
       "canonical_key": "arxiv:2512.24601",
       "title": "Recursive Language Models",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Alex L. Zhang",
+        "Tim Kraska",
+        "Omar Khattab"
+      ],
+      "publication_date": "2025-12-31",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2512.24601"
       },
@@ -4868,18 +5047,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2512.24601v3"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000381",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2512.24601"
+        "arxiv:2512.24601",
+        "title-author:recursive language models|alex l zhang"
       ]
     },
     {
@@ -5049,31 +5235,52 @@
     {
       "canonical_key": "arxiv:2603.18897",
       "title": "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving (PASTE)",
-      "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "title_aliases": [
+        "Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving"
+      ],
+      "authors": [
+        "Yifan Sui",
+        "Han Zhao",
+        "Rui Ma",
+        "Zhiyuan He",
+        "Hao Wang",
+        "Kaiqiang Xu",
+        "Kai Chen",
+        "Jianxun Li",
+        "Yuqing Yang"
+      ],
+      "publication_date": "2026-03-19",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2603.18897"
       },
       "arxiv_versions": [
-        "v3"
+        "v3",
+        "v4"
       ],
       "source_urls": [
-        "https://arxiv.org/abs/2603.18897v3"
+        "https://arxiv.org/abs/2603.18897v3",
+        "https://arxiv.org/abs/2603.18897v4"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000430",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2603.18897"
+        "arxiv:2603.18897",
+        "title-author:parallelizing tool execution and llm generation for low latency agent serving|yifan sui"
       ]
     },
     {
@@ -5205,9 +5412,14 @@
       "canonical_key": "arxiv:2606.13643",
       "title": "Recursive Agent Harnesses",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Elias Lumer",
+        "Sahil Sen",
+        "Kevin Paul",
+        "Vamse Kumar Subbiah"
+      ],
+      "publication_date": "2026-06-11",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2606.13643"
       },
@@ -5217,18 +5429,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2606.13643v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000428",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2606.13643"
+        "arxiv:2606.13643",
+        "title-author:recursive agent harnesses|elias lumer"
       ]
     },
     {
@@ -5333,9 +5552,14 @@
       "canonical_key": "arxiv:2607.10183",
       "title": "Automated Tensor Scheduling for Hybrid CPU-GPU LLM Inference on Consumer Devices",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Yangyijian Liu",
+        "Hongyi Ye",
+        "Mingyang Li",
+        "Wu-jun Li"
+      ],
+      "publication_date": "2026-07-11",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2607.10183"
       },
@@ -5345,18 +5569,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2607.10183v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000398",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2607.10183"
+        "arxiv:2607.10183",
+        "title-author:automated tensor scheduling for hybrid cpu gpu llm inference on consumer devices|yangyijian liu"
       ]
     },
     {
@@ -5475,9 +5706,19 @@
       "canonical_key": "arxiv:2609.01481",
       "title": "Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Haoyang Yan",
+        "Min-le Su",
+        "Hangfan Zhang",
+        "Zhanhao Li",
+        "Chen Zhang",
+        "Shao Zhang",
+        "Yang Chen",
+        "Lei Bai",
+        "Shuyue Hu"
+      ],
+      "publication_date": "2026-09-01",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2609.01481"
       },
@@ -5487,48 +5728,71 @@
       "source_urls": [
         "https://arxiv.org/abs/2609.01481v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000401",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2609.01481"
+        "arxiv:2609.01481",
+        "title-author:harness of harness multi day autonomous software development with continual improvement|haoyang yan"
       ]
     },
     {
       "canonical_key": "arxiv:2609.02737",
       "title": "Language Models Can Control Their Own Attention",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Namgyu Ho",
+        "Huzama Ahmad",
+        "Woosung Koh",
+        "Se-Young Yun",
+        "Tal Schuster",
+        "Cicero Nogueira dos Santos"
+      ],
+      "publication_date": "2026-09-02",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2609.02737"
       },
       "arxiv_versions": [
-        "v1"
+        "v1",
+        "v2"
       ],
       "source_urls": [
-        "https://arxiv.org/abs/2609.02737v1"
+        "https://arxiv.org/abs/2609.02737v1",
+        "https://arxiv.org/abs/2609.02737v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000402",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2609.02737"
+        "arxiv:2609.02737",
+        "title-author:language models can control their own attention|namgyu ho"
       ]
     },
     {
@@ -5578,9 +5842,13 @@
       "canonical_key": "arxiv:2609.16247",
       "title": "The Pain Axis: LLMs Represent Self-Directed Harm and Act on It",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Valen Tagliabue",
+        "Leonard Dung",
+        "Cameron Berg"
+      ],
+      "publication_date": "2026-09-14",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2609.16247"
       },
@@ -5590,27 +5858,39 @@
       "source_urls": [
         "https://arxiv.org/abs/2609.16247v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000403",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2609.16247"
+        "arxiv:2609.16247",
+        "title-author:the pain axis llms represent self directed harm and act on it|valen tagliabue"
       ]
     },
     {
       "canonical_key": "arxiv:2609.19107",
       "title": "How Model Growth, Recursion, and Boundary Operators Influence Scaling Exponents",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Zixi Chen",
+        "Akshay Vegesna",
+        "Samip Dahal",
+        "Andrew Gordon Wilson"
+      ],
+      "publication_date": "2026-09-16",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2609.19107"
       },
@@ -5620,18 +5900,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2609.19107v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000404",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2609.19107"
+        "arxiv:2609.19107",
+        "title-author:how model growth recursion and boundary operators influence scaling exponents|zixi chen"
       ]
     },
     {

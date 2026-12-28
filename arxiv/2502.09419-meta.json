@@ -1,0 +1,21 @@
+{
+  "id": "2502.09419v1",
+  "title": "On multi-token prediction for efficient LLM inference",
+  "authors": [
+    "Somesh Mehra",
+    "Javier Alonso Garcia",
+    "Lukas Mauch"
+  ],
+  "published": "2025-02-13",
+  "updated": "2025-02-13T15:42:44Z",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "abstract": "We systematically investigate multi-token prediction (MTP) capabilities within LLMs pre-trained for next-token prediction (NTP). We first show that such models inherently possess MTP capabilities via numerical marginalization over intermediate token probabilities, though performance is data-dependent and improves with model scale. Furthermore, we explore the challenges of integrating MTP heads into frozen LLMs and find that their hidden layers are strongly specialized for NTP, making adaptation non-trivial. Finally, we show that while joint training of MTP heads with the backbone improves performance, it cannot fully overcome this barrier, prompting further research in this direction. Our findings provide a deeper understanding of MTP applied to pretrained LLMs, informing strategies for accelerating inference through parallel token prediction.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2502.09419v1",
+    "pdf": "https://arxiv.org/pdf/2502.09419v1"
+  }
+}

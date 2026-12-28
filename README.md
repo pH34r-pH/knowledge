@@ -12,6 +12,8 @@ and corpus with `rg`; generated navigation graphs are no longer required.
 
 **Continue building:** [BUILDING.md](BUILDING.md) — how to run the loop, the four research harnesses, and where all state lives.
 
+[Long Haul research intake, 2026-12-28](references/external/long-haul-intake-2026-12-28.md) connects the public implementation and experiment backlog to 110 works, including six papers on memory and reasoning. The [source audit](references/external/long-haul-intake-audit-2026-12-28.json) distinguishes explicit references, named methods and selected citation trails.
+
 **Research provenance:** [domain-scaling-lab literature audit (2026-09-01)](reports/domain-scaling-lab-literature-audit-2026-09-01.md) — the deduplicated, source-resolved bibliography behind the representation, receiver, geometry, modularity, training-dynamics, and numerical-representation research branches; [machine-readable JSON](reports/domain-scaling-lab-literature-audit-2026-09-01.json).
 
 **Recurrent dynamics research (2026-10-09):** [Clark Lyapunov paper and 12 published/preprint predecessors](references/external/recurrent-dynamics-intake-2026-10-09.md) — numerical Lyapunov controls, task-preserving manifolds, recurrent-depth stability and latent-state handoff, with explicit evidence boundaries; [scoped identity audit](references/external/recurrent-dynamics-intake-audit-2026-10-09.json). Canonical Work identities: `KWRK-000175`–`KWRK-000187`.

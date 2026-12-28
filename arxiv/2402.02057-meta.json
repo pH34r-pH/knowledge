@@ -1,0 +1,22 @@
+{
+  "id": "2402.02057v1",
+  "title": "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding",
+  "authors": [
+    "Yichao Fu",
+    "Peter Bailis",
+    "Ion Stoica",
+    "Hao Zhang"
+  ],
+  "published": "2024-02-03",
+  "updated": "2024-02-03T06:37:50Z",
+  "categories": [
+    "cs.LG",
+    "cs.CL"
+  ],
+  "primary_category": "cs.LG",
+  "abstract": "Autoregressive decoding of large language models (LLMs) is memory bandwidth bounded, resulting in high latency and significant wastes of the parallel processing power of modern accelerators. Existing methods for accelerating LLM decoding often require a draft model (e.g., speculative decoding), which is nontrivial to obtain and unable to generalize. In this paper, we introduce Lookahead decoding, an exact, parallel decoding algorithm that accelerates LLM decoding without needing auxiliary models or data stores. It allows trading per-step log(FLOPs) to reduce the number of total decoding steps, is more parallelizable on single or multiple modern accelerators, and is compatible with concurrent memory-efficient attention (e.g., FlashAttention). Our implementation of Lookahead decoding can speed up autoregressive decoding by up to 1.8x on MT-bench and 4x with strong scaling on multiple GPUs in code completion tasks. Our code is avialable at https://github.com/hao-ai-lab/LookaheadDecoding",
+  "links": {
+    "abs": "https://arxiv.org/abs/2402.02057v1",
+    "pdf": "https://arxiv.org/pdf/2402.02057v1"
+  }
+}
