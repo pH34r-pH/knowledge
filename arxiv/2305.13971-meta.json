@@ -1,0 +1,23 @@
+{
+  "id": "2305.13971v6",
+  "title": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+  "authors": [
+    "Saibo Geng",
+    "Martin Josifoski",
+    "Maxime Peyrard",
+    "Robert West"
+  ],
+  "published": "2023-05-23",
+  "updated": "2024-01-18T13:35:55Z",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "abstract": "Despite their impressive performance, large language models (LMs) still struggle with reliably generating complex output structures when not finetuned to follow the required output format exactly. To address this issue, grammar-constrained decoding (GCD) can be used to control the generation of LMs, guaranteeing that the output follows a given structure. Most existing GCD methods are, however, limited to specific tasks, such as parsing or code generation. In this work, we demonstrate that formal grammars can describe the output space for a much wider range of tasks and argue that GCD can serve as a unified framework for structured NLP tasks in general. For increased flexibility, we introduce input-dependent grammars, which allow the grammar to depend on the input and thus enable the generation of different output structures for different inputs. We then empirically demonstrate the power and flexibility of GCD-enhanced LMs on (1) information extraction, (2) entity disambiguation, and (3) constituency parsing. Our results indicate that grammar-constrained LMs substantially outperform unconstrained LMs or even beat task-specific finetuned models. Grammar constraints thus hold great promise for harnessing off-the-shelf LMs for a wide range of structured NLP tasks, especially where training data is scarce or finetuning is expensive. Code and data: https://github.com/epfl-dlab/GCD.",
+  "links": {
+    "abs": "https://arxiv.org/abs/2305.13971v6",
+    "pdf": "https://arxiv.org/pdf/2305.13971v6"
+  }
+}

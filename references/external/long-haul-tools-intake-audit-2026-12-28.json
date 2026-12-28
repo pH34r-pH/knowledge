@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-28",
+  "scope": "Selected public sources for deterministic computation, tool selection and constrained edit generation. Identity intake only. No source permissions, accepted claims, verification of results or adoption assertions.",
+  "repository": "https://github.com/pH34r-pH/long-haul",
+  "baseline": "12739859dc734083260cb3a7240cdfa59f18a19d",
+  "prior_registry_sha256": "6a3a42fa84adea3198b2d55a4d5fbe41cf8e11d1194624249c9a7fadedefd7ef",
+  "works": [
+    {
+      "work_id": "KWRK-000437",
+      "topic": "Execution",
+      "short_name": "PAL",
+      "title": "PAL: Program-aided Language Models",
+      "arxiv_revision": "2211.10435v2",
+      "source_url": "https://arxiv.org/abs/2211.10435v2",
+      "pdf_sha256": "388628b05575ce71a9e8c0dd3a371addcb293f3b4fe31f61d58f7ec99560597b",
+      "proceedings_url": "https://proceedings.mlr.press/v202/gao23f.html"
+    },
+    {
+      "work_id": "KWRK-000438",
+      "topic": "Execution",
+      "short_name": "Program of Thoughts",
+      "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+      "arxiv_revision": "2211.12588v4",
+      "source_url": "https://arxiv.org/abs/2211.12588v4",
+      "pdf_sha256": "34aaf52e7e0ca5acd46e811fff318a9c99310c1921d2b759640361aa2d6165f1"
+    },
+    {
+      "work_id": "KWRK-000439",
+      "topic": "Execution",
+      "short_name": "FinQA",
+      "title": "FinQA: A Dataset of Numerical Reasoning over Financial Data",
+      "arxiv_revision": "2109.00122v3",
+      "source_url": "https://arxiv.org/abs/2109.00122v3",
+      "pdf_sha256": "ce0c8b8f525be9c94f884cb6488041f1e3f0a3c64a86396fe7771c698fb64260",
+      "proceedings_url": "https://aclanthology.org/2021.emnlp-main.300/"
+    },
+    {
+      "work_id": "KWRK-000440",
+      "topic": "Execution",
+      "short_name": "Faithful CoT",
+      "title": "Faithful Chain-of-Thought Reasoning",
+      "arxiv_revision": "2301.13379v3",
+      "source_url": "https://arxiv.org/abs/2301.13379v3",
+      "pdf_sha256": "0391b7fd3e6436a94ccd9843d3852f0f4720793c78f04aec60149e68ab1b1423"
+    },
+    {
+      "work_id": "KWRK-000441",
+      "topic": "Tool choice",
+      "short_name": "WTU-EVAL",
+      "title": "WTU-EVAL: A Whether-or-Not Tool Usage Evaluation Benchmark for Large Language Models",
+      "arxiv_revision": "2407.12823v1",
+      "source_url": "https://arxiv.org/abs/2407.12823v1",
+      "pdf_sha256": "dcc38ae4332a36836248f7eb084b303dc86f74b13968507047f9363ab98d04e5"
+    },
+    {
+      "work_id": "KWRK-000442",
+      "topic": "Tool choice",
+      "short_name": "When2Call",
+      "title": "When2Call: When (not) to Call Tools",
+      "arxiv_revision": "2504.18851v1",
+      "source_url": "https://arxiv.org/abs/2504.18851v1",
+      "pdf_sha256": "7730715b1e8ee9607968e1730a093cf7464f9273b8aed6a0f4a747cfb7bd2ae9",
+      "proceedings_url": "https://aclanthology.org/2025.naacl-long.174/"
+    },
+    {
+      "work_id": "KWRK-000443",
+      "topic": "Structured output",
+      "short_name": "Grammar-constrained decoding",
+      "title": "Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning",
+      "arxiv_revision": "2305.13971v6",
+      "source_url": "https://arxiv.org/abs/2305.13971v6",
+      "pdf_sha256": "20ed0253e57333df090c589287aed20ff4575b63863149356438f02e1d958a5c",
+      "proceedings_url": "https://aclanthology.org/2023.emnlp-main.674/"
+    },
+    {
+      "work_id": "KWRK-000444",
+      "topic": "Structured output",
+      "short_name": "ToolDec",
+      "title": "Don't Fine-Tune, Decode: Syntax Error-Free Tool Use via Constrained Decoding",
+      "arxiv_revision": "2310.07075v3",
+      "source_url": "https://arxiv.org/abs/2310.07075v3",
+      "pdf_sha256": "3f8e4cd4a3f54cd20e448f003383488141d9b3de4074d66cb2ed9e05e0e5417c"
+    },
+    {
+      "work_id": "KWRK-000445",
+      "topic": "Structured output",
+      "short_name": "CRANE",
+      "title": "CRANE: Reasoning with constrained LLM generation",
+      "arxiv_revision": "2502.09061v4",
+      "source_url": "https://arxiv.org/abs/2502.09061v4",
+      "pdf_sha256": "050488c06c18a3b5794fec214e9b16a5484de1153dad682172920a853f06063f",
+      "proceedings_url": "https://proceedings.mlr.press/v267/banerjee25a.html"
+    },
+    {
+      "work_id": "KWRK-000446",
+      "topic": "Patch generation",
+      "short_name": "Repilot",
+      "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+      "arxiv_revision": "2309.00608v3",
+      "source_url": "https://arxiv.org/abs/2309.00608v3",
+      "pdf_sha256": "5c66e885ab47f34d17bed681fe029bff84567e9bb3f3157a5bd9da8dc5486124"
+    },
+    {
+      "work_id": "KWRK-000447",
+      "topic": "Verification",
+      "short_name": "Training Verifiers",
+      "title": "Training Verifiers to Solve Math Word Problems",
+      "arxiv_revision": "2110.14168v2",
+      "source_url": "https://arxiv.org/abs/2110.14168v2",
+      "pdf_sha256": "a52417d8fcd006de882e3b404850e2cc4246815828897c18c6ce6c7a448985a4"
+    },
+    {
+      "work_id": "KWRK-000448",
+      "topic": "Execution",
+      "short_name": "ARCHER",
+      "title": "ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models",
+      "arxiv_revision": "2611.18494v1",
+      "source_url": "https://arxiv.org/abs/2611.18494v1",
+      "pdf_sha256": "f33fadc693dc40b03e32ccedfbf2af9bd173b95619fbcc7761d9c0b3570a2065"
+    },
+    {
+      "work_id": "KWRK-000449",
+      "topic": "Tool choice",
+      "short_name": "Constraint Tax",
+      "title": "Constraint Tax in Open-Weight LLMs: An Empirical Study of Tool Calling Suppression Under Structured Output Constraints",
+      "arxiv_revision": "2606.25605v1",
+      "source_url": "https://arxiv.org/abs/2606.25605v1",
+      "pdf_sha256": "9c74b0722b711602627e243d0866013e34898560c342989807627a7a8cf68db5"
+    },
+    {
+      "work_id": "KWRK-000450",
+      "topic": "Structured output",
+      "short_name": "StructureBench",
+      "title": "StructureBench: A Unified Benchmark Suite for Multi-Scenario Structured Generation Tasks with On-Device Models",
+      "source_url": "https://ijcai.org/proceedings/2026/267",
+      "doi": "10.24963/ijcai.2026/267",
+      "pdf_url": "https://ijcai.org/proceedings/2026/0267.pdf"
+    }
+  ]
+}
