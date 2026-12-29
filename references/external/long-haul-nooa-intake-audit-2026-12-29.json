@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "scope": "Research on typed reasoning methods and independent completion checks. Source identity only. No approval for downstream use.",
+  "repository": "https://github.com/pH34r-pH/long-haul",
+  "baseline": "cc8ab8102ab0d26b02bdf20272bc1ae1f98c3086",
+  "prior_registry_sha256": "79b3a271105900b9be00ed2c6122136800c4f911c868c8ff176d57ea669015a8",
+  "implementation": "https://github.com/NVIDIA-NeMo/labs-OO-Agents/tree/9ebcd42307fc258fe3aac53f759f87ef7f6b1ef7",
+  "works": [
+    {
+      "work_id": "KWRK-000457",
+      "short_name": "NOOA",
+      "title": "NVIDIA-labs OO Agents: Native Python Object-Oriented Agents",
+      "arxiv_revision": "2607.20709v1",
+      "source_url": "https://arxiv.org/abs/2607.20709v1",
+      "pdf_sha256": "d1c259cd4c58becc8881c3ca269da8f4c4ffbd5f9342a7fe79071515334aad08",
+      "question": "Which choices in a typed coding workflow require model inference, and how should the host verify them?"
+    }
+  ]
+}

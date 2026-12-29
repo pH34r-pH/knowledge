@@ -15,8 +15,8 @@
   },
   "coverage": {
     "KWRK_records_before_reconciliation": 80,
-    "KWRK_records_current": 456,
-    "KWRK_records_added_after_identity_checks": 376,
+    "KWRK_records_current": 457,
+    "KWRK_records_added_after_identity_checks": 377,
     "DLS_audit_records": 75,
     "matched_identity_count": 2,
     "baseline_union_rows": 153,
@@ -27,7 +27,7 @@
     "nonpaper_source_pointers": 14,
     "unresolved_names_only": 14,
     "provisional_influence_unverified_candidates": 12,
-    "metadata_field_discrepancies": 35
+    "metadata_field_discrepancies": 36
   },
   "field_discrepancies": [
     {
@@ -374,6 +374,35 @@
                 {
                   "type": "ExternalWork",
                   "id": "KWRK-000285"
+                }
+              ]
+            }
+          ],
+          "resolution": "Both public metadata values are retained; the difference is not adjudicated by this identity crosswalk."
+        }
+      ]
+    },
+    {
+      "canonical_key": "arxiv:2310.01798",
+      "fields": [
+        {
+          "field": "title",
+          "variants": [
+            {
+              "value": "LLMs Cannot Self-Correct Reasoning Yet",
+              "sources": [
+                {
+                  "type": "reviewed_transfer_payload",
+                  "canonical_key": "arxiv:2310.01798"
+                }
+              ]
+            },
+            {
+              "value": "Large Language Models Cannot Self-Correct Reasoning Yet",
+              "sources": [
+                {
+                  "type": "ExternalWork",
+                  "id": "KWRK-000455"
                 }
               ]
             }
@@ -1061,8 +1090,8 @@
   "input_snapshots": [
     {
       "path": "references/external/works.jsonl",
-      "sha256": "79b3a271105900b9be00ed2c6122136800c4f911c868c8ff176d57ea669015a8",
-      "record_count": 456
+      "sha256": "017a0b0ce4dbbf400c55c07f46b8b673ea051e0cf87eb4b964b18db9c535ec05",
+      "record_count": 457
     },
     {
       "path": "reports/domain-scaling-lab-literature-audit-2026-09-01.json",
@@ -3546,10 +3575,20 @@
     {
       "canonical_key": "arxiv:2310.01798",
       "title": "LLMs Cannot Self-Correct Reasoning Yet",
-      "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "title_aliases": [
+        "Large Language Models Cannot Self-Correct Reasoning Yet"
+      ],
+      "authors": [
+        "Jie Huang",
+        "Xinyun Chen",
+        "Swaroop Mishra",
+        "Huaixiu Steven Zheng",
+        "Adams Wei Yu",
+        "Xinying Song",
+        "Denny Zhou"
+      ],
+      "publication_date": "2023-10-03",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2310.01798"
       },
@@ -3559,18 +3598,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2310.01798v2"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000455",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2310.01798"
+        "arxiv:2310.01798",
+        "title-author:large language models cannot self correct reasoning yet|jie huang"
       ]
     },
     {
@@ -5594,9 +5640,25 @@
       "canonical_key": "arxiv:2607.20709",
       "title": "NVIDIA-labs OO Agents: Native Python Object-Oriented Agents",
       "title_aliases": [],
-      "authors": [],
-      "publication_date": null,
-      "venue": null,
+      "authors": [
+        "Paul Furgale",
+        "Severin Klingler",
+        "James Nolan",
+        "Matt Staats",
+        "Gaia Di Lorenzo",
+        "Elisa Martinez Abad",
+        "Christian Schüller",
+        "Razvan Dinu",
+        "Alessio Devoto",
+        "Pascal Berard",
+        "Gal Kaplun",
+        "Elad Sarafian",
+        "Riccardo Roveri",
+        "Leon Derczynski",
+        "Ricardo Silveira Cabral"
+      ],
+      "publication_date": "2026-07-22",
+      "venue": "arXiv preprint",
       "canonical_identifiers": {
         "arxiv": "2607.20709"
       },
@@ -5606,18 +5668,25 @@
       "source_urls": [
         "https://arxiv.org/abs/2607.20709v1"
       ],
-      "work_records": [],
+      "work_records": [
+        {
+          "id": "KWRK-000457",
+          "status": "ACTIVE"
+        }
+      ],
       "public_audit_records": [],
       "supplemental_statuses": [
         "identity lead; reconcile registry before adding"
       ],
       "source_kinds": [
-        "identity_lead"
+        "identity_lead",
+        "work"
       ],
-      "identity_status": "supplemental_identity_only",
+      "identity_status": "recorded_in_works",
       "adoption_status": "not_asserted",
       "deduplication_aliases": [
-        "arxiv:2607.20709"
+        "arxiv:2607.20709",
+        "title-author:nvidia labs oo agents native python object oriented agents|paul furgale"
       ]
     },
     {
